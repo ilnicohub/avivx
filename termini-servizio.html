@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termini di Servizio — AVIVX</title>
+    <meta name="description" content="Termini e condizioni di utilizzo della piattaforma AVIVX. Leggi i diritti e gli obblighi di utenti e provider.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .legal-hero {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            padding: 120px 0 60px;
+            text-align: center;
+            color: var(--white);
+        }
+        .legal-hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            color: var(--white);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+        .legal-hero h1 {
+            font-size: clamp(28px, 4vw, 44px);
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+        .legal-hero .last-update {
+            font-size: 14px;
+            opacity: 0.65;
+        }
+        .legal-body { padding: 72px 0 100px; }
+        .legal-container {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .legal-toc {
+            background: var(--gray-50);
+            border: 1px solid var(--gray-100);
+            border-radius: var(--radius-lg);
+            padding: 28px 32px;
+            margin-bottom: 56px;
+        }
+        .legal-toc h3 {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--gray-500);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 16px;
+        }
+        .legal-toc ol { padding-left: 20px; margin: 0; }
+        .legal-toc li {
+            font-size: 14px;
+            color: var(--primary);
+            font-weight: 500;
+            margin-bottom: 6px;
+            line-height: 1.5;
+        }
+        .legal-toc a { color: var(--primary); text-decoration: none; }
+        .legal-toc a:hover { text-decoration: underline; }
+        .legal-section { margin-bottom: 52px; }
+        .legal-section h2 {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--gray-900);
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--primary-50);
+        }
+        .legal-section h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--gray-800);
+            margin: 24px 0 10px;
+        }
+        .legal-section p {
+            font-size: 15px;
+            color: var(--gray-600);
+            line-height: 1.8;
+            margin-bottom: 14px;
+        }
+        .legal-section ul, .legal-section ol {
+            padding-left: 22px;
+            margin-bottom: 14px;
+        }
+        .legal-section li {
+            font-size: 15px;
+            color: var(--gray-600);
+            line-height: 1.8;
+            margin-bottom: 6px;
+        }
+        .legal-highlight {
+            background: var(--primary-50);
+            border-left: 4px solid var(--primary);
+            border-radius: 0 var(--radius) var(--radius) 0;
+            padding: 16px 20px;
+            margin: 20px 0;
+        }
+        .legal-highlight p {
+            margin: 0;
+            color: var(--primary-dark);
+            font-weight: 500;
+        }
+        .legal-warning {
+            background: #FEF3C7;
+            border-left: 4px solid #D97706;
+            border-radius: 0 var(--radius) var(--radius) 0;
+            padding: 16px 20px;
+            margin: 20px 0;
+        }
+        .legal-warning p {
+            margin: 0;
+            color: #92400E;
+            font-weight: 500;
+            font-size: 14px;
+        }
+        .legal-contact-box {
+            background: var(--primary-dark);
+            color: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            margin-top: 48px;
+        }
+        .legal-contact-box h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--white);
+        }
+        .legal-contact-box p {
+            font-size: 14px;
+            opacity: 0.8;
+            margin-bottom: 4px;
+            line-height: 1.6;
+            color: var(--white);
+        }
+        .legal-contact-box a { color: #93C5FD; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-mark">✦</span>
+                <span class="logo-name">AVIVX</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html#funzionalita" class="nav-link">Funzionalità</a>
+                <a href="index.html#avivxai" class="nav-link">AVIVX AI</a>
+                <a href="index.html#prezzi" class="nav-link">Prezzi</a>
+                <a href="index.html#testimonianze" class="nav-link">Recensioni</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="index.html#faq" class="nav-link">FAQ</a>
+                <a href="index.html#contatto" class="nav-cta">Richiedi una Demo</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Apri menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="legal-hero">
+        <div class="container">
+            <div class="legal-hero-badge">Documenti legali</div>
+            <h1>Termini di Servizio</h1>
+            <p class="last-update">Ultimo aggiornamento: 4 maggio 2026</p>
+        </div>
+    </header>
+
+    <section class="legal-body">
+        <div class="legal-container">
+
+            <div class="legal-highlight">
+                <p>📋 Leggere attentamente i presenti Termini di Servizio prima di utilizzare la piattaforma AVIVX. L'utilizzo del servizio implica l'accettazione integrale di questi termini.</p>
+            </div>
+
+            <div class="legal-toc">
+                <h3>Indice</h3>
+                <ol>
+                    <li><a href="#definizioni">Definizioni</a></li>
+                    <li><a href="#accettazione">Accettazione dei termini</a></li>
+                    <li><a href="#account">Account e accesso</a></li>
+                    <li><a href="#servizi">Descrizione del servizio</a></li>
+                    <li><a href="#pagamenti">Abbonamenti e pagamenti</a></li>
+                    <li><a href="#utilizzo">Utilizzo accettabile</a></li>
+                    <li><a href="#dati">Dati e proprietà intellettuale</a></li>
+                    <li><a href="#disponibilita">Disponibilità del servizio</a></li>
+                    <li><a href="#responsabilita">Limitazione di responsabilità</a></li>
+                    <li><a href="#risoluzione">Durata e risoluzione</a></li>
+                    <li><a href="#modifiche">Modifiche ai termini</a></li>
+                    <li><a href="#legge">Legge applicabile e foro competente</a></li>
+                </ol>
+            </div>
+
+            <div class="legal-section" id="definizioni">
+                <h2>1. Definizioni</h2>
+                <p>Nei presenti Termini di Servizio, i seguenti termini avranno il significato indicato:</p>
+                <ul>
+                    <li><strong>"AVIVX"</strong> — la piattaforma software di gestione salone accessibile su avivx.it</li>
+                    <li><strong>"Provider"</strong> — il soggetto che sviluppa e gestisce AVIVX</li>
+                    <li><strong>"Utente"</strong> o <strong>"Cliente"</strong> — il titolare di un salone o centro estetico che sottoscrive un abbonamento ad AVIVX</li>
+                    <li><strong>"Collaboratore"</strong> — dipendente o collaboratore dell'Utente che accede ad AVIVX con credenziali fornite dall'Utente</li>
+                    <li><strong>"Dati del Salone"</strong> — tutti i dati inseriti dall'Utente nella piattaforma (clienti, appuntamenti, fatture, ecc.)</li>
+                    <li><strong>"Abbonamento"</strong> — il contratto a pagamento che consente l'accesso alle funzionalità della piattaforma</li>
+                </ul>
+            </div>
+
+            <div class="legal-section" id="accettazione">
+                <h2>2. Accettazione dei termini</h2>
+                <p>Utilizzando AVIVX, dichiari di aver letto, compreso e di accettare integralmente i presenti Termini di Servizio e la <a href="privacy-policy.html">Privacy Policy</a>.</p>
+                <p>Se utilizzi AVIVX per conto di un'azienda o di un'organizzazione, dichiari di avere l'autorità di vincolare tale entità ai presenti Termini.</p>
+                <p>L'utilizzo della piattaforma è consentito esclusivamente a persone maggiorenni (18+) e a titolari di attività commerciali regolari.</p>
+            </div>
+
+            <div class="legal-section" id="account">
+                <h2>3. Account e accesso</h2>
+                <h3>3.1 Registrazione</h3>
+                <p>Per utilizzare AVIVX è necessario creare un account fornendo informazioni accurate, complete e aggiornate. L'Utente è responsabile della veridicità dei dati forniti.</p>
+                <h3>3.2 Sicurezza delle credenziali</h3>
+                <p>L'Utente è responsabile di mantenere riservate le proprie credenziali di accesso e di tutte le attività compiute tramite il proprio account. In caso di accesso non autorizzato, è obbligatorio notificarlo immediatamente al Provider.</p>
+                <h3>3.3 Account multipli</h3>
+                <p>Non è consentito creare più account per la stessa attività commerciale senza preventiva autorizzazione scritta del Provider.</p>
+                <h3>3.4 Collaboratori</h3>
+                <p>L'Utente può invitare collaboratori alla piattaforma. È responsabile del comportamento dei collaboratori e dell'utilizzo che questi fanno della piattaforma.</p>
+            </div>
+
+            <div class="legal-section" id="servizi">
+                <h2>4. Descrizione del servizio</h2>
+                <p>AVIVX è una piattaforma SaaS (Software as a Service) per la gestione di saloni di parrucchieri, centri estetici e saloni di bellezza. Include le seguenti funzionalità principali:</p>
+                <ul>
+                    <li>Gestione dell'agenda appuntamenti</li>
+                    <li>Schede clienti e CRM</li>
+                    <li>Fatturazione e prima nota</li>
+                    <li>Gestione dipendenti e operatori</li>
+                    <li>Magazzino e gestione prodotti</li>
+                    <li>Gift card digitali</li>
+                    <li>Statistiche e dashboard</li>
+                    <li>Notifiche push ai clienti</li>
+                    <li>Funzionalità di intelligenza artificiale (AVIVXAI, piani superiori)</li>
+                </ul>
+                <p>Le funzionalità disponibili dipendono dal piano di abbonamento sottoscritto. Il Provider si riserva il diritto di modificare, aggiungere o rimuovere funzionalità previo avviso di almeno 30 giorni.</p>
+            </div>
+
+            <div class="legal-section" id="pagamenti">
+                <h2>5. Abbonamenti e pagamenti</h2>
+                <h3>5.1 Piani disponibili</h3>
+                <p>AVIVX è disponibile nei piani indicati nella <a href="index.html#prezzi">pagina prezzi</a>. I prezzi sono espressi in Euro e includono IVA dove applicabile.</p>
+                <h3>5.2 Fatturazione</h3>
+                <p>L'abbonamento viene rinnovato automaticamente (mensile o annuale) alla scadenza, fino a disdetta. Il pagamento viene addebitato all'inizio di ogni periodo di abbonamento.</p>
+                <h3>5.3 Rimborsi</h3>
+                <p>In caso di problemi tecnici imputabili al Provider che rendano il servizio inutilizzabile per più di 24 ore consecutive, l'Utente può richiedere un rimborso proporzionale. Le richieste di rimborso per cambio di idea non sono accettate dopo 14 giorni dall'attivazione.</p>
+                <div class="legal-warning">
+                    <p>⚠️ La mancata ricezione della fattura non esonera dall'obbligo di pagamento. Assicurati che i dati di fatturazione siano aggiornati.</p>
+                </div>
+                <h3>5.4 Periodo di prova</h3>
+                <p>Ove disponibile, il periodo di prova gratuito non richiede inserimento di metodo di pagamento. Al termine del periodo di prova, il servizio si interrompe automaticamente senza addebiti.</p>
+                <h3>5.5 Inadempimento</h3>
+                <p>In caso di mancato pagamento, il Provider si riserva il diritto di sospendere l'accesso al servizio dopo 7 giorni di ritardo e di risolvere il contratto dopo 30 giorni.</p>
+            </div>
+
+            <div class="legal-section" id="utilizzo">
+                <h2>6. Utilizzo accettabile</h2>
+                <p>L'Utente si impegna a utilizzare AVIVX esclusivamente per scopi leciti e conformi alla legge. È vietato:</p>
+                <ul>
+                    <li>Utilizzare il servizio per attività illegali o fraudolente</li>
+                    <li>Tentare di accedere a dati di altri utenti o sistemi non autorizzati</li>
+                    <li>Caricare virus, malware o qualsiasi codice dannoso</li>
+                    <li>Effettuare reverse engineering, decompilare o disassemblare il software</li>
+                    <li>Rivendere o sublicenziare l'accesso a AVIVX a terze parti</li>
+                    <li>Sovraccaricare intenzionalmente i server (attacchi DoS)</li>
+                    <li>Automatizzare l'accesso alla piattaforma senza autorizzazione scritta</li>
+                    <li>Inserire dati di clienti senza il loro consenso al trattamento</li>
+                </ul>
+                <p>Il Provider si riserva il diritto di sospendere o chiudere immediatamente gli account che violino queste regole.</p>
+            </div>
+
+            <div class="legal-section" id="dati">
+                <h2>7. Dati e proprietà intellettuale</h2>
+                <h3>7.1 Dati del Salone</h3>
+                <p>I Dati del Salone inseriti dall'Utente rimangono di proprietà esclusiva dell'Utente. AVIVX non rivendica diritti di proprietà su tali dati.</p>
+                <p>Concedendo a AVIVX il diritto di elaborare i dati del salone, l'Utente conferma di avere tutte le autorizzazioni necessarie (incluso il consenso dei propri clienti) per il loro trattamento.</p>
+                <h3>7.2 Export dei dati</h3>
+                <p>L'Utente può esportare i propri dati in qualsiasi momento tramite le funzionalità della piattaforma. In caso di cessazione del servizio, l'Utente ha 30 giorni per scaricare i propri dati prima della cancellazione definitiva.</p>
+                <h3>7.3 Proprietà intellettuale di AVIVX</h3>
+                <p>Il software AVIVX, il logo, il design, il codice sorgente, i testi e tutti i contenuti della piattaforma sono di proprietà esclusiva del Provider e protetti dalle leggi sul diritto d'autore. È vietata qualsiasi riproduzione non autorizzata.</p>
+                <h3>7.4 Feedback</h3>
+                <p>I feedback e i suggerimenti forniti dall'Utente possono essere utilizzati dal Provider per migliorare la piattaforma, senza obbligo di compensazione.</p>
+            </div>
+
+            <div class="legal-section" id="disponibilita">
+                <h2>8. Disponibilità del servizio</h2>
+                <p>AVIVX punta a garantire una disponibilità (uptime) del 99,5% su base mensile, escluse le finestre di manutenzione programmate.</p>
+                <p>Le manutenzioni pianificate vengono comunicate con almeno 24 ore di anticipo tramite email o avviso in-app. Non possono essere garantite disponibilità specifiche durante eventi straordinari (calamità naturali, attacchi informatici, problemi di terze parti).</p>
+                <p>Il Provider non è responsabile per interruzioni causate da problemi di connettività dell'Utente o forza maggiore.</p>
+            </div>
+
+            <div class="legal-section" id="responsabilita">
+                <h2>9. Limitazione di responsabilità</h2>
+                <p>Nei limiti consentiti dalla legge applicabile:</p>
+                <ul>
+                    <li>AVIVX è fornito "così com'è" (as-is), senza garanzie di idoneità per scopi specifici</li>
+                    <li>Il Provider non è responsabile per perdite di dati causate da comportamenti scorretti dell'Utente</li>
+                    <li>La responsabilità totale del Provider nei confronti dell'Utente è limitata all'importo pagato negli ultimi 3 mesi di abbonamento</li>
+                    <li>Il Provider non è responsabile per danni indiretti, perdita di profitti o opportunità commerciali</li>
+                </ul>
+                <p>Nulla nel presente articolo esclude la responsabilità del Provider per dolo o colpa grave.</p>
+            </div>
+
+            <div class="legal-section" id="risoluzione">
+                <h2>10. Durata e risoluzione</h2>
+                <h3>10.1 Durata</h3>
+                <p>Il contratto di abbonamento ha durata pari al periodo selezionato (mensile o annuale) e si rinnova automaticamente salvo disdetta.</p>
+                <h3>10.2 Disdetta da parte dell'Utente</h3>
+                <p>L'Utente può disdire l'abbonamento in qualsiasi momento dalle impostazioni dell'account. La disdetta avrà effetto al termine del periodo già pagato, senza rimborso del residuo.</p>
+                <h3>10.3 Risoluzione da parte del Provider</h3>
+                <p>Il Provider può risolvere il contratto con preavviso di 30 giorni per qualsiasi motivo, o immediatamente in caso di violazione grave dei presenti Termini.</p>
+                <h3>10.4 Effetti della cessazione</h3>
+                <p>Alla cessazione del contratto, l'accesso viene revocato. I dati sono conservati per 30 giorni per permettere l'export, poi eliminati definitivamente.</p>
+            </div>
+
+            <div class="legal-section" id="modifiche">
+                <h2>11. Modifiche ai termini</h2>
+                <p>Il Provider si riserva il diritto di modificare i presenti Termini in qualsiasi momento. Le modifiche sostanziali vengono comunicate via email con almeno 15 giorni di anticipo.</p>
+                <p>Continuando a utilizzare AVIVX dopo la data di entrata in vigore delle modifiche, l'Utente accetta i nuovi Termini. In caso di disaccordo, l'Utente ha il diritto di recedere dal contratto entro il periodo di preavviso.</p>
+            </div>
+
+            <div class="legal-section" id="legge">
+                <h2>12. Legge applicabile e foro competente</h2>
+                <p>I presenti Termini di Servizio sono regolati dalla legge italiana. Per qualsiasi controversia derivante dall'interpretazione o esecuzione dei presenti Termini, le parti si impegnano in primo luogo a cercare una soluzione amichevole.</p>
+                <p>In caso di mancato accordo, la controversia sarà sottoposta alla competenza esclusiva del Foro di <strong>Udine</strong>, salvo diverso accordo scritto tra le parti.</p>
+                <p>Per i consumatori (non titolari di partita IVA), si applicano le disposizioni del Codice del Consumo italiano (D.Lgs. 206/2005) e la competenza territoriale è quella del domicilio del consumatore.</p>
+            </div>
+
+            <div class="legal-contact-box">
+                <h3>Domande sui Termini di Servizio?</h3>
+                <p>Il nostro team legale è disponibile per chiarimenti.</p>
+                <p>📧 <a href="mailto:legal@avivx.it">legal@avivx.it</a></p>
+                <p>Risponderemo entro 3 giorni lavorativi.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-mark">✦</span>
+                        <span class="logo-name">AVIVX</span>
+                    </a>
+                    <p class="footer-tagline">Il gestionale professionale per saloni di parrucchieri, centri estetici e saloni di bellezza. Made with ❤️ in Italy.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Prodotto</h4>
+                    <ul>
+                        <li><a href="index.html#funzionalita">Funzionalità</a></li>
+                        <li><a href="index.html#prezzi">Prezzi</a></li>
+                        <li><a href="index.html#contatto">Demo gratuita</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Supporto</h4>
+                    <ul>
+                        <li><a href="index.html#faq">FAQ</a></li>
+                        <li><a href="index.html#contatto">Contattaci</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Azienda</h4>
+                    <ul>
+                        <li><a href="chi-siamo.html">Chi siamo</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="termini-servizio.html" style="color:var(--primary);">Termini di servizio</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 AVIVX. Tutti i diritti riservati.</span>
+                <span>P.IVA: IT00000000000 — Made in Italy</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog AVIVX — News, consigli e aggiornamenti per saloni e centri estetici</title>
+    <meta name="description" content="Leggi gli ultimi articoli di AVIVX: consigli per la gestione del salone, aggiornamenti del software, tendenze del settore beauty.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <style>
+        /* ── BLOG-SPECIFIC STYLES ── */
+        .blog-hero {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            padding: calc(var(--nav-h) + 64px) 0 72px;
+            text-align: center;
+            color: var(--white);
+        }
+        .blog-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: rgba(255,255,255,0.9);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        .blog-hero-title {
+            font-size: clamp(32px, 5vw, 52px);
+            font-weight: 900;
+            line-height: 1.15;
+            margin-bottom: 16px;
+        }
+        .blog-hero-sub {
+            font-size: 18px;
+            color: rgba(255,255,255,0.7);
+            max-width: 540px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* ── BLOG FILTERS ── */
+        .blog-filters {
+            padding: 32px 0 0;
+            background: var(--white);
+            border-bottom: 1px solid var(--gray-100);
+        }
+        .blog-filters-inner {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            overflow-x: auto;
+            padding-bottom: 0;
+            scrollbar-width: none;
+        }
+        .blog-filters-inner::-webkit-scrollbar { display: none; }
+        .bfilter {
+            padding: 8px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--gray-500);
+            background: var(--gray-100);
+            border: none;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+        .bfilter:hover { color: var(--primary); background: var(--primary-50); }
+        .bfilter.active { background: var(--primary); color: var(--white); }
+
+        /* ── BLOG GRID ── */
+        .blog-section {
+            padding: 64px 0 96px;
+            background: var(--gray-50);
+        }
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-bottom: 48px;
+        }
+        .blog-card {
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            border: 1px solid var(--gray-100);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+        }
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--gray-200);
+        }
+        .blog-card-img {
+            aspect-ratio: 16/9;
+            overflow: hidden;
+        }
+        .blog-card-thumb {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 52px;
+            background: var(--primary-50);
+        }
+        .blog-card-body {
+            padding: 24px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .blog-card-meta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+        .blog-tag {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+        .tag-software  { background: #DBEAFE; color: #1D4ED8; }
+        .tag-gestione  { background: #D1FAE5; color: #065F46; }
+        .tag-beauty    { background: #FDE68A; color: #92400E; }
+        .tag-ai        { background: #EDE9FE; color: #6D28D9; }
+        .tag-marketing { background: #FCE7F3; color: #9D174D; }
+        .blog-date {
+            font-size: 12px;
+            color: var(--gray-400);
+            font-weight: 500;
+        }
+        .blog-card-title {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--gray-900);
+            line-height: 1.35;
+            margin-bottom: 10px;
+        }
+        .blog-card:hover .blog-card-title { color: var(--primary); }
+        .blog-card-excerpt {
+            font-size: 14px;
+            color: var(--gray-500);
+            line-height: 1.7;
+            flex: 1;
+            margin-bottom: 20px;
+        }
+        .blog-card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-top: 1px solid var(--gray-100);
+            padding-top: 16px;
+        }
+        .blog-author {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .author-av {
+            width: 28px; height: 28px;
+            border-radius: 50%;
+            color: var(--white);
+            font-size: 10px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .author-name { font-size: 12px; font-weight: 600; color: var(--gray-700); }
+        .blog-read-time {
+            font-size: 12px;
+            color: var(--gray-400);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        /* ── FEATURED ARTICLE ── */
+        .blog-featured {
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            border: 1px solid var(--gray-200);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            margin-bottom: 48px;
+            transition: box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+        }
+        .blog-featured:hover { box-shadow: var(--shadow-xl); }
+        .blog-featured-thumb {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+            min-height: 300px;
+        }
+        .blog-featured-body {
+            padding: 48px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .blog-featured-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 16px;
+        }
+        .blog-featured-title {
+            font-size: clamp(22px, 3vw, 30px);
+            font-weight: 900;
+            color: var(--gray-900);
+            line-height: 1.25;
+            margin-bottom: 16px;
+        }
+        .blog-featured:hover .blog-featured-title { color: var(--primary); }
+        .blog-featured-excerpt {
+            font-size: 15px;
+            color: var(--gray-500);
+            line-height: 1.75;
+            margin-bottom: 28px;
+            flex: 1;
+        }
+        .blog-featured-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        .blog-featured-cta svg { transition: transform 0.2s; }
+        .blog-featured:hover .blog-featured-cta svg { transform: translateX(4px); }
+
+        /* ── LOAD MORE ── */
+        .blog-load-more {
+            text-align: center;
+        }
+
+        /* ── NEWSLETTER ── */
+        .blog-newsletter {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            border-radius: var(--radius-xl);
+            padding: 48px 40px;
+            text-align: center;
+            color: var(--white);
+            margin-top: 64px;
+        }
+        .blog-newsletter h3 {
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+        .blog-newsletter p {
+            color: rgba(255,255,255,0.7);
+            font-size: 16px;
+            margin-bottom: 28px;
+        }
+        .newsletter-form {
+            display: flex;
+            gap: 12px;
+            max-width: 440px;
+            margin: 0 auto;
+        }
+        .newsletter-form input {
+            flex: 1;
+            padding: 12px 16px;
+            border-radius: var(--radius);
+            border: none;
+            font-size: 14px;
+            font-family: inherit;
+            outline: none;
+        }
+        .newsletter-form button {
+            padding: 12px 24px;
+            background: var(--accent);
+            color: var(--white);
+            border: none;
+            border-radius: var(--radius);
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: inherit;
+            white-space: nowrap;
+            transition: background 0.2s;
+        }
+        .newsletter-form button:hover { background: var(--accent-dark); }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 1024px) {
+            .blog-grid { grid-template-columns: 1fr 1fr; }
+            .blog-featured { grid-template-columns: 1fr; }
+            .blog-featured-thumb { min-height: 200px; }
+        }
+        @media (max-width: 640px) {
+            .blog-grid { grid-template-columns: 1fr; }
+            .blog-featured-body { padding: 28px 24px; }
+            .newsletter-form { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-mark">✦</span>
+                <span class="logo-name">AVIVX</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html#funzionalita" class="nav-link">Funzionalità</a>
+                <a href="index.html#avivxai" class="nav-link">AVIVX AI</a>
+                <a href="index.html#prezzi" class="nav-link">Prezzi</a>
+                <a href="index.html#testimonianze" class="nav-link">Recensioni</a>
+                <a href="blog.html" class="nav-link" style="color:var(--primary);">Blog</a>
+                <a href="index.html#faq" class="nav-link">FAQ</a>
+                <a href="index.html#contatto" class="nav-cta">Richiedi una Demo</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Apri menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== BLOG HERO ===== -->
+    <header class="blog-hero">
+        <div class="container">
+            <div class="blog-hero-badge">📝 Blog AVIVX</div>
+            <h1 class="blog-hero-title">News, consigli e aggiornamenti<br>per il settore beauty</h1>
+            <p class="blog-hero-sub">Articoli pratici per gestire meglio il tuo salone, sfruttare l'intelligenza artificiale e restare aggiornato sulle ultime novità del settore.</p>
+        </div>
+    </header>
+
+    <!-- ===== FILTRI ===== -->
+    <div class="blog-filters">
+        <div class="container">
+            <div class="blog-filters-inner">
+                <button class="bfilter active" data-filter="tutti">Tutti</button>
+                <button class="bfilter" data-filter="software">Aggiornamenti Software</button>
+                <button class="bfilter" data-filter="gestione">Gestione Salone</button>
+                <button class="bfilter" data-filter="ai">AVIVX AI</button>
+                <button class="bfilter" data-filter="marketing">Marketing & Clienti</button>
+                <button class="bfilter" data-filter="beauty">Tendenze Beauty</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== BLOG CONTENT ===== -->
+    <section class="blog-section">
+        <div class="container">
+
+            <!-- ARTICOLO IN EVIDENZA -->
+            <a href="articoli/avivxai-clienti-dormienti.html" class="blog-featured reveal">
+                <div class="blog-featured-thumb">🤖</div>
+                <div class="blog-featured-body">
+                    <div class="blog-featured-label">
+                        <span>⭐ In evidenza</span>
+                        <span class="blog-tag tag-ai" style="margin-left:8px">AVIVX AI</span>
+                    </div>
+                    <h2 class="blog-featured-title">Come AVIVXAI recupera i clienti dormienti automaticamente</h2>
+                    <p class="blog-featured-excerpt">Il modulo AI di AVIVX analizza lo storico appuntamenti e identifica i clienti che non visitano il salone da oltre 60 giorni. Scopri come usare questa funzione per aumentare le prenotazioni senza sforzo.</p>
+                    <div style="display:flex;align-items:center;gap:16px;margin-bottom:20px;">
+                        <span class="blog-date">📅 4 Maggio 2026</span>
+                        <span class="blog-read-time">⏱ 5 min di lettura</span>
+                    </div>
+                    <span class="blog-featured-cta">
+                        Leggi l'articolo
+                        <svg width="16" height="16" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                </div>
+            </a>
+
+            <!-- GRIGLIA ARTICOLI -->
+            <div class="blog-grid" id="blogGrid">
+
+                <a href="articoli/gestire-agenda-salone.html" class="blog-card reveal" data-category="gestione">
+                    <div class="blog-card-img">
+                        <div class="blog-card-thumb">📅</div>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-card-meta">
+                            <span class="blog-tag tag-gestione">Gestione Salone</span>
+                            <span class="blog-date">28 Aprile 2026</span>
+                        </div>
+                        <h3 class="blog-card-title">5 errori comuni nella gestione dell'agenda di un salone</h3>
+                        <p class="blog-card-excerpt">Doppi appuntamenti, dimenticanze, clienti che non si presentano... Scopri i 5 errori più frequenti e come evitarli con un gestionale digitale.</p>
+                        <div class="blog-card-footer">
+                            <div class="blog-author">
+                                <div class="author-av" style="background:#263589">NF</div>
+                                <span class="author-name">Team AVIVX</span>
+                            </div>
+                            <span class="blog-read-time">⏱ 4 min</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="articoli/gift-card-natale.html" class="blog-card reveal" data-category="marketing">
+                    <div class="blog-card-img">
+                        <div class="blog-card-thumb">🎁</div>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-card-meta">
+                            <span class="blog-tag tag-marketing">Marketing & Clienti</span>
+                            <span class="blog-date">20 Aprile 2026</span>
+                        </div>
+                        <h3 class="blog-card-title">Le gift card digitali: come aumentare il fatturato del 30% sotto le feste</h3>
+                        <p class="blog-card-excerpt">I buoni regalo digitali sono diventati uno degli strumenti più potenti per i saloni. Ecco come configurarli in AVIVX e come promuoverli ai tuoi clienti.</p>
+                        <div class="blog-card-footer">
+                            <div class="blog-author">
+                                <div class="author-av" style="background:#059669">NF</div>
+                                <span class="author-name">Team AVIVX</span>
+                            </div>
+                            <span class="blog-read-time">⏱ 6 min</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="articoli/aggiornamento-v1-11.html" class="blog-card reveal" data-category="software">
+                    <div class="blog-card-img">
+                        <div class="blog-card-thumb">🚀</div>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-card-meta">
+                            <span class="blog-tag tag-software">Aggiornamenti Software</span>
+                            <span class="blog-date">6 Aprile 2026</span>
+                        </div>
+                        <h3 class="blog-card-title">AVIVX v1.11 — Tutte le novità dell'ultimo aggiornamento</h3>
+                        <p class="blog-card-excerpt">Nuova interfaccia, miglioramenti all'agenda, gestione multi-sede e molto altro. Tutto quello che c'è di nuovo nella versione 1.11 di AVIVX.</p>
+                        <div class="blog-card-footer">
+                            <div class="blog-author">
+                                <div class="author-av" style="background:#0284C7">NF</div>
+                                <span class="author-name">Team AVIVX</span>
+                            </div>
+                            <span class="blog-read-time">⏱ 3 min</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="articoli/notifiche-push-promemoria.html" class="blog-card reveal" data-category="marketing">
+                    <div class="blog-card-img">
+                        <div class="blog-card-thumb">🔔</div>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-card-meta">
+                            <span class="blog-tag tag-marketing">Marketing & Clienti</span>
+                            <span class="blog-date">15 Marzo 2026</span>
+                        </div>
+                        <h3 class="blog-card-title">Notifiche push: come ridurre i no-show del 40% con i promemoria automatici</h3>
+                        <p class="blog-card-excerpt">I clienti dimenticano gli appuntamenti. Con le notifiche push di AVIVX, puoi inviare promemoria automatici e ridurre drasticamente le assenze impreviste.</p>
+                        <div class="blog-card-footer">
+                            <div class="blog-author">
+                                <div class="author-av" style="background:#7C3AED">NF</div>
+                                <span class="author-name">Team AVIVX</span>
+                            </div>
+                            <span class="blog-read-time">⏱ 5 min</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="articoli/pacchetti-servizi.html" class="blog-card reveal" data-category="gestione">
+                    <div class="blog-card-img">
+                        <div class="blog-card-thumb">⭐</div>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-card-meta">
+                            <span class="blog-tag tag-gestione">Gestione Salone</span>
+                            <span class="blog-date">3 Marzo 2026</span>
+                        </div>
+                        <h3 class="blog-card-title">Pacchetti servizi prepagati: lo strumento per fidelizzare i clienti</h3>
+                        <p class="blog-card-excerpt">Scopri come i pacchetti prepagati aumentano la frequenza di visita dei clienti e garantiscono entrate prevedibili al tuo salone ogni mese.</p>
+                        <div class="blog-card-footer">
+                            <div class="blog-author">
+                                <div class="author-av" style="background:#D97706">NF</div>
+                                <span class="author-name">Team AVIVX</span>
+                            </div>
+                            <span class="blog-read-time">⏱ 4 min</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="articoli/tendenze-beauty-2026.html" class="blog-card reveal" data-category="beauty">
+                    <div class="blog-card-img">
+                        <div class="blog-card-thumb">✨</div>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-card-meta">
+                            <span class="blog-tag tag-beauty">Tendenze Beauty</span>
+                            <span class="blog-date">18 Febbraio 2026</span>
+                        </div>
+                        <h3 class="blog-card-title">Le 7 tendenze beauty che domineranno il 2026</h3>
+                        <p class="blog-card-excerpt">Dal colore tortoiseshell ai tagli curtain bangs, fino ai trattamenti skin-care in salone: ecco cosa chiedono i clienti nel 2026 e come prepararsi.</p>
+                        <div class="blog-card-footer">
+                            <div class="blog-author">
+                                <div class="author-av" style="background:#EC4899">NF</div>
+                                <span class="author-name">Team AVIVX</span>
+                            </div>
+                            <span class="blog-read-time">⏱ 7 min</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="articoli/dashboard-statistiche.html" class="blog-card reveal" data-category="gestione">
+                    <div class="blog-card-img">
+                        <div class="blog-card-thumb">📊</div>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-card-meta">
+                            <span class="blog-tag tag-gestione">Gestione Salone</span>
+                            <span class="blog-date">5 Febbraio 2026</span>
+                        </div>
+                        <h3 class="blog-card-title">Come leggere le statistiche del tuo salone e prendere decisioni migliori</h3>
+                        <p class="blog-card-excerpt">Fatturato per operatore, servizi più richiesti, scontrino medio: spieghiamo le metriche più importanti della dashboard AVIVX e cosa fanno capire.</p>
+                        <div class="blog-card-footer">
+                            <div class="blog-author">
+                                <div class="author-av" style="background:#263589">NF</div>
+                                <span class="author-name">Team AVIVX</span>
+                            </div>
+                            <span class="blog-read-time">⏱ 6 min</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="articoli/magazzino-salone.html" class="blog-card reveal" data-category="gestione">
+                    <div class="blog-card-img">
+                        <div class="blog-card-thumb">📦</div>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-card-meta">
+                            <span class="blog-tag tag-gestione">Gestione Salone</span>
+                            <span class="blog-date">20 Gennaio 2026</span>
+                        </div>
+                        <h3 class="blog-card-title">Gestione magazzino: smetti di fare ordini a memoria</h3>
+                        <p class="blog-card-excerpt">Tenere traccia delle scorte a mano è un rischio. Con il modulo magazzino di AVIVX puoi impostare soglie minime e ricevere avvisi automatici prima che i prodotti finiscano.</p>
+                        <div class="blog-card-footer">
+                            <div class="blog-author">
+                                <div class="author-av" style="background:#059669">NF</div>
+                                <span class="author-name">Team AVIVX</span>
+                            </div>
+                            <span class="blog-read-time">⏱ 4 min</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="articoli/pwa-app-salone.html" class="blog-card reveal" data-category="software">
+                    <div class="blog-card-img">
+                        <div class="blog-card-thumb">📱</div>
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-card-meta">
+                            <span class="blog-tag tag-software">Aggiornamenti Software</span>
+                            <span class="blog-date">8 Gennaio 2026</span>
+                        </div>
+                        <h3 class="blog-card-title">PWA: perché AVIVX funziona come un'app senza scaricarla</h3>
+                        <p class="blog-card-excerpt">Cos'è una Progressive Web App e perché per i saloni è meglio di un'app tradizionale? Spieghiamo i vantaggi pratici per chi lavora in movimento.</p>
+                        <div class="blog-card-footer">
+                            <div class="blog-author">
+                                <div class="author-av" style="background:#0284C7">NF</div>
+                                <span class="author-name">Team AVIVX</span>
+                            </div>
+                            <span class="blog-read-time">⏱ 5 min</span>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-mark">✦</span>
+                        <span class="logo-name">AVIVX</span>
+                    </a>
+                    <p class="footer-tagline">Il gestionale professionale per saloni di parrucchieri, centri estetici e saloni di bellezza. Made with ❤️ in Italy.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+                        </a>
+                        <a href="#" aria-label="Facebook" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Prodotto</h4>
+                    <ul>
+                        <li><a href="index.html#funzionalita">Funzionalità</a></li>
+                        <li><a href="index.html#prezzi">Prezzi</a></li>
+                        <li><a href="index.html#preview">Anteprima</a></li>
+                        <li><a href="index.html#contatto">Demo gratuita</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Supporto</h4>
+                    <ul>
+                        <li><a href="index.html#faq">FAQ</a></li>
+                        <li><a href="index.html#contatto">Contattaci</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Azienda</h4>
+                    <ul>
+                        <li><a href="chi-siamo.html">Chi siamo</a></li>
+                        <li><a href="blog.html" style="color:var(--primary);">Blog</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="termini-servizio.html">Termini di servizio</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 AVIVX. Tutti i diritti riservati.</span>
+                <span>P.IVA: IT00000000000 — Made in Italy</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        AOS.init({ duration: 600, easing: 'ease-out-quart', once: true, offset: 60 });
+
+        /* Blog-specific JS */
+        // Filter buttons
+        document.querySelectorAll('.bfilter').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.bfilter').forEach(function (b) { b.classList.remove('active'); });
+                this.classList.add('active');
+
+                const filter = this.dataset.filter;
+                document.querySelectorAll('.blog-card').forEach(function (card) {
+                    if (filter === 'tutti' || card.dataset.category === filter) {
+                        card.style.display = '';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Newsletter
+        function handleNewsletter(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            btn.textContent = 'Iscritto! ✓';
+            btn.style.background = '#059669';
+            btn.disabled = true;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- =========================================================
+         MODIFICA QUESTO ARTICOLO:
+         - Aggiorna <title>, <meta description> e og:title/description
+         - Cambia la variabile JS: ARTICLE_DATE, ARTICLE_READ_TIME
+         - Modifica la sezione <article> con il tuo contenuto
+         ========================================================= -->
+    <title>Come AVIVXAI recupera i clienti dormienti automaticamente — Blog AVIVX</title>
+    <meta name="description" content="Il modulo AI di AVIVX analizza lo storico appuntamenti e identifica i clienti che non visitano il salone da oltre 60 giorni.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Come AVIVXAI recupera i clienti dormienti automaticamente">
+    <meta property="og:description" content="Il modulo AI di AVIVX analizza lo storico appuntamenti e identifica i clienti che non visitano il salone da oltre 60 giorni.">
+    <meta property="og:type" content="article">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <style>
+        /* ── ARTICLE LAYOUT ── */
+        .article-hero {
+            background: linear-gradient(135deg, #080C18 0%, #1C286E 100%);
+            padding: calc(var(--nav-h) + 48px) 0 64px;
+            color: var(--white);
+        }
+        .article-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: rgba(255,255,255,0.5);
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+        .article-breadcrumb a {
+            color: rgba(255,255,255,0.55);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .article-breadcrumb a:hover { color: var(--white); }
+        .article-breadcrumb span { color: rgba(255,255,255,0.25); }
+        .article-category {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(129,140,248,0.15);
+            border: 1px solid rgba(129,140,248,0.3);
+            color: #A5B4FC;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 5px 14px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        .article-title {
+            font-size: clamp(28px, 5vw, 48px);
+            font-weight: 900;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            max-width: 780px;
+        }
+        .article-meta-row {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .article-author-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .author-av-lg {
+            width: 36px; height: 36px;
+            background: var(--primary-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--white);
+        }
+        .author-info-name { font-size: 14px; font-weight: 600; color: rgba(255,255,255,0.9); }
+        .author-info-role { font-size: 12px; color: rgba(255,255,255,0.45); }
+        .article-date-info {
+            font-size: 13px;
+            color: rgba(255,255,255,0.5);
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .article-emoji-hero {
+            font-size: 80px;
+            text-align: center;
+            padding: 40px 0 0;
+        }
+
+        /* ── ARTICLE BODY ── */
+        .article-layout {
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            gap: 48px;
+            align-items: start;
+            padding: 64px 0 96px;
+        }
+        .article-body {
+            min-width: 0;
+        }
+        /* Contenuto articolo — modifica qui sotto */
+        .article-content {
+            font-size: 17px;
+            line-height: 1.85;
+            color: var(--gray-700);
+        }
+        .article-content h2 {
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--gray-900);
+            margin: 48px 0 16px;
+            padding-top: 16px;
+        }
+        .article-content h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--gray-800);
+            margin: 36px 0 12px;
+        }
+        .article-content p { margin-bottom: 20px; }
+        .article-content ul, .article-content ol {
+            margin: 0 0 20px 24px;
+        }
+        .article-content li { margin-bottom: 8px; }
+        .article-content strong { color: var(--gray-900); font-weight: 700; }
+        .article-content a {
+            color: var(--primary);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+        .article-content a:hover { color: var(--primary-dark); }
+        .article-content blockquote {
+            border-left: 4px solid var(--primary);
+            background: var(--primary-50);
+            padding: 16px 24px;
+            border-radius: 0 var(--radius) var(--radius) 0;
+            margin: 28px 0;
+            font-style: italic;
+            color: var(--gray-600);
+        }
+        .article-content blockquote strong { color: var(--primary-dark); }
+        .info-box {
+            background: var(--primary-50);
+            border: 1px solid rgba(38,53,137,0.15);
+            border-radius: var(--radius-lg);
+            padding: 20px 24px;
+            margin: 28px 0;
+        }
+        .info-box-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .info-box p { font-size: 15px; color: var(--gray-600); margin-bottom: 0; }
+
+        /* ── SIDEBAR ── */
+        .article-sidebar {
+            position: sticky;
+            top: calc(var(--nav-h) + 24px);
+        }
+        .sidebar-card {
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            border-radius: var(--radius-xl);
+            padding: 24px;
+            margin-bottom: 20px;
+        }
+        .sidebar-card h4 {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--gray-100);
+        }
+        .toc-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .toc-list a {
+            font-size: 13px;
+            color: var(--gray-500);
+            text-decoration: none;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            line-height: 1.4;
+            transition: color 0.2s;
+        }
+        .toc-list a:hover { color: var(--primary); }
+        .toc-num {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--primary);
+            background: var(--primary-50);
+            min-width: 20px; height: 20px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+        .sidebar-cta {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            border-radius: var(--radius-xl);
+            padding: 28px 24px;
+            color: var(--white);
+            text-align: center;
+        }
+        .sidebar-cta h4 { font-size: 18px; font-weight: 800; margin-bottom: 10px; border: none; padding: 0; color: var(--white); }
+        .sidebar-cta p { font-size: 13px; color: rgba(255,255,255,0.7); margin-bottom: 20px; line-height: 1.6; }
+        .sidebar-cta a {
+            display: block;
+            background: var(--accent);
+            color: var(--white);
+            font-size: 14px;
+            font-weight: 700;
+            padding: 12px;
+            border-radius: var(--radius);
+            text-decoration: none;
+            text-align: center;
+            transition: background 0.2s;
+        }
+        .sidebar-cta a:hover { background: var(--accent-dark); }
+        .related-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .related-item {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+            text-decoration: none;
+            color: inherit;
+        }
+        .related-icon {
+            font-size: 22px;
+            flex-shrink: 0;
+            width: 40px; height: 40px;
+            background: var(--gray-50);
+            border-radius: var(--radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .related-title { font-size: 13px; font-weight: 600; color: var(--gray-700); line-height: 1.4; transition: color 0.2s; }
+        .related-item:hover .related-title { color: var(--primary); }
+        .related-date { font-size: 11px; color: var(--gray-400); margin-top: 2px; }
+
+        /* ── ARTICLE FOOTER ── */
+        .article-tags {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin: 48px 0 32px;
+            padding-top: 32px;
+            border-top: 1px solid var(--gray-100);
+        }
+        .article-tags span { font-size: 13px; color: var(--gray-500); font-weight: 600; }
+        .article-tag-pill {
+            font-size: 12px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            background: var(--gray-100);
+            color: var(--gray-600);
+            font-weight: 500;
+        }
+        .article-share {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 48px;
+        }
+        .article-share span { font-size: 13px; color: var(--gray-500); font-weight: 600; }
+        .share-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 8px 16px;
+            border-radius: var(--radius);
+            border: 1px solid var(--gray-200);
+            cursor: pointer;
+            background: var(--white);
+            color: var(--gray-700);
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+        .share-btn:hover { background: var(--gray-50); border-color: var(--gray-300); }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 1024px) {
+            .article-layout { grid-template-columns: 1fr; }
+            .article-sidebar { position: static; }
+        }
+        @media (max-width: 640px) {
+            .article-meta-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-inner">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-mark">✦</span>
+                <span class="logo-name">AVIVX</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="../index.html#funzionalita" class="nav-link">Funzionalità</a>
+                <a href="../index.html#avivxai" class="nav-link">AVIVX AI</a>
+                <a href="../index.html#prezzi" class="nav-link">Prezzi</a>
+                <a href="../index.html#testimonianze" class="nav-link">Recensioni</a>
+                <a href="../blog.html" class="nav-link" style="color:var(--primary);">Blog</a>
+                <a href="../index.html#faq" class="nav-link">FAQ</a>
+                <a href="../index.html#contatto" class="nav-cta">Richiedi una Demo</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Apri menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== ARTICLE HERO ===== -->
+    <header class="article-hero">
+        <div class="container">
+            <!-- Breadcrumb -->
+            <nav class="article-breadcrumb" aria-label="Breadcrumb">
+                <a href="../index.html">Home</a>
+                <span>›</span>
+                <a href="../blog.html">Blog</a>
+                <span>›</span>
+                <span>AVIVX AI</span>
+            </nav>
+
+            <!-- Categoria -->
+            <div class="article-category">🤖 AVIVX AI</div>
+
+            <!-- Titolo articolo — MODIFICA QUI -->
+            <h1 class="article-title">Come AVIVXAI recupera i clienti dormienti automaticamente</h1>
+
+            <!-- Meta -->
+            <div class="article-meta-row">
+                <div class="article-author-row">
+                    <div class="author-av-lg">NF</div>
+                    <div>
+                        <div class="author-info-name">Team AVIVX</div>
+                        <div class="author-info-role">Software per saloni</div>
+                    </div>
+                </div>
+                <div class="article-date-info">
+                    <!-- MODIFICA: data e tempo di lettura -->
+                    <span>📅 4 Maggio 2026</span>
+                    <span>⏱ 5 min di lettura</span>
+                </div>
+            </div>
+        </div>
+        <div class="article-emoji-hero">🤖</div>
+    </header>
+
+    <!-- ===== ARTICLE LAYOUT ===== -->
+    <div class="container">
+        <div class="article-layout">
+
+            <!-- CORPO ARTICOLO — MODIFICA QUI SOTTO -->
+            <main class="article-body">
+                <div class="article-content">
+
+                    <!-- Paragrafo introduttivo -->
+                    <p>
+                        Quante volte ti è capitato di pensare "non vedo più Mario da un bel po'" e non fare nulla perché sei occupato con i clienti del momento? È un problema comune: i clienti <strong>dormienti</strong> — quelli che non prenotano da 60, 90 o 120 giorni — rappresentano un fatturato potenziale enorme che si perde ogni mese in silenzio.
+                    </p>
+                    <p>
+                        AVIVXAI, il modulo di intelligenza artificiale integrato in AVIVX, risolve esattamente questo problema. Analizza automaticamente lo storico degli appuntamenti e ti segnala chi non è tornato da troppo tempo, così puoi agire prima che il cliente si "perda" definitivamente.
+                    </p>
+
+                    <div class="info-box">
+                        <div class="info-box-title">💡 In breve</div>
+                        <p>AVIVXAI analizza ogni giorno lo storico dei tuoi clienti. Se qualcuno non prenota entro la sua finestra temporale abituale, viene inserito nella lista "Clienti dormienti" con il numero di giorni dall'ultima visita e un suggerimento d'azione.</p>
+                    </div>
+
+                    <h2>Cos'è un cliente "dormiente"?</h2>
+                    <p>
+                        Un cliente dormiente è chi ha visitato il salone almeno una volta ma che non ha prenotato nuovi appuntamenti entro un periodo più lungo del solito. Il sistema calcola la <strong>frequenza media di visita</strong> di ogni cliente e, se il tempo dall'ultima visita supera quella soglia, lo classifica come dormiente.
+                    </p>
+                    <p>
+                        Ad esempio: se Luisa viene mediamente ogni 35 giorni e sono passati 65 giorni dall'ultima visita, AVIVXAI la segnala. Non è una soglia fissa per tutti, ma personalizzata su ciascun cliente.
+                    </p>
+
+                    <h2>Come funziona il modulo in AVIVX</h2>
+                    <p>Nella sezione AVIVX AI trovi la scheda <strong>"Clienti dormienti"</strong> che mostra:</p>
+                    <ul>
+                        <li>Nome e cognome del cliente</li>
+                        <li>Data dell'ultima visita</li>
+                        <li>Numero di giorni trascorsi</li>
+                        <li>Numero totale di appuntamenti nel passato</li>
+                        <li>Servizi preferiti (per personalizzare il messaggio)</li>
+                    </ul>
+                    <p>
+                        Puoi filtrare per intervallo (60 giorni, 90 giorni, 6 mesi) e ordinare per priorità — ad esempio, i clienti con molti appuntamenti passati hanno più valore e conviene ricontattarli prima.
+                    </p>
+
+                    <h2 id="come-ricontattare">Come ricontattare i clienti efficacemente</h2>
+                    <p>
+                        AVIVXAI ti fornisce la lista — il ricontatto spetta a te. Ma non preoccuparti: con le informazioni disponibili, costruire un messaggio personalizzato è semplice.
+                    </p>
+
+                    <blockquote>
+                        <strong>"Ciao Maria! Sono passati quasi due mesi dalla tua ultima visita 😊 Hai del tempo questa settimana per un taglio e colore? Ti aspettiamo!"</strong>
+                        <br><br>Un messaggio WhatsApp personalizzato ha un tasso di risposta di 5-10 volte superiore a un messaggio generico.
+                    </blockquote>
+
+                    <h3>Canali consigliati per il ricontatto</h3>
+                    <ul>
+                        <li><strong>WhatsApp personale</strong> — Il più efficace. Tasso di apertura oltre 90%.</li>
+                        <li><strong>SMS</strong> — Ottimo per chi non usa WhatsApp.</li>
+                        <li><strong>Telefonata breve</strong> — Per i clienti più fedeli e storici.</li>
+                        <li><strong>Email</strong> — Meno immediata ma utile per campagne periodiche.</li>
+                    </ul>
+
+                    <h2>Risultati concreti</h2>
+                    <p>
+                        Dai dati raccolti sui saloni che usano AVIVX con il modulo AI attivo, il recupero medio dei clienti dormienti si attesta tra il <strong>15% e il 30%</strong> ogni mese — dipende da quanto frequentemente viene usata la funzione e dalla qualità dei messaggi di ricontatto.
+                    </p>
+                    <p>
+                        In un salone con 200 clienti attivi, con 30 clienti dormienti al mese, recuperarne anche solo 6-8 significa <strong>200-300€ di fatturato extra</strong> che altrimenti sarebbe andato perso.
+                    </p>
+
+                    <h2>Come attivare il modulo AVIVXAI</h2>
+                    <p>
+                        Il modulo AVIVX AI è incluso nei piani <strong>Pro</strong> e <strong>Business</strong>. Se sei già su uno di questi piani, la sezione AI è accessibile dal menu laterale. Se sei sul piano Base, puoi fare upgrade in qualsiasi momento dalle impostazioni del tuo account.
+                    </p>
+                    <p>
+                        Vuoi vedere come funziona dal vivo? <a href="../index.html#contatto">Richiedi una demo gratuita</a> — ti mostriamo il modulo AI in azione sul tuo profilo.
+                    </p>
+
+                </div>
+
+                <!-- Tags -->
+                <div class="article-tags">
+                    <span>Tag:</span>
+                    <span class="article-tag-pill">AI</span>
+                    <span class="article-tag-pill">Clienti</span>
+                    <span class="article-tag-pill">Fidelizzazione</span>
+                    <span class="article-tag-pill">AVIVXAI</span>
+                    <span class="article-tag-pill">Marketing</span>
+                </div>
+
+                <!-- Share -->
+                <div class="article-share">
+                    <span>Condividi:</span>
+                    <button class="share-btn" onclick="navigator.clipboard.writeText(location.href); this.textContent='✓ Link copiato!'">
+                        🔗 Copia link
+                    </button>
+                    <button class="share-btn" onclick="window.open('https://wa.me/?text=' + encodeURIComponent(document.title + ' ' + location.href))">
+                        💬 WhatsApp
+                    </button>
+                    <button class="share-btn" onclick="window.open('https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(location.href))">
+                        💼 LinkedIn
+                    </button>
+                </div>
+            </main>
+
+            <!-- SIDEBAR -->
+            <aside class="article-sidebar">
+
+                <!-- Indice -->
+                <div class="sidebar-card">
+                    <h4>📋 In questo articolo</h4>
+                    <ul class="toc-list">
+                        <li>
+                            <a href="#come-ricontattare">
+                                <span class="toc-num">1</span>
+                                Cos'è un cliente dormiente
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#come-ricontattare">
+                                <span class="toc-num">2</span>
+                                Come funziona il modulo
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#come-ricontattare">
+                                <span class="toc-num">3</span>
+                                Come ricontattare i clienti
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#come-ricontattare">
+                                <span class="toc-num">4</span>
+                                Risultati concreti
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#come-ricontattare">
+                                <span class="toc-num">5</span>
+                                Come attivare AVIVXAI
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- CTA -->
+                <div class="sidebar-cta">
+                    <h4>Prova AVIVX Ora</h4>
+                    <p>Scopri quanti clienti dormienti hai nel tuo salone con una demo gratuita e personalizzata.</p>
+                    <a href="../index.html#contatto">Richiedi la demo →</a>
+                </div>
+
+            </aside>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="footer-logo">
+                        <span class="logo-mark">✦</span>
+                        <span class="logo-name">AVIVX</span>
+                    </a>
+                    <p class="footer-tagline">Il gestionale professionale per saloni di parrucchieri, centri estetici e saloni di bellezza. Made with ❤️ in Italy.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Prodotto</h4>
+                    <ul>
+                        <li><a href="../index.html#funzionalita">Funzionalità</a></li>
+                        <li><a href="../index.html#prezzi">Prezzi</a></li>
+                        <li><a href="../index.html#contatto">Demo gratuita</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Risorse</h4>
+                    <ul>
+                        <li><a href="../blog.html">Blog</a></li>
+                        <li><a href="../index.html#faq">FAQ</a></li>
+                        <li><a href="../index.html#contatto">Contattaci</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legale</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Termini di servizio</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 AVIVX. Tutti i diritti riservati.</span>
+                <span>Made in Italy</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="../script.js"></script>
+    <script>AOS.init({ duration: 600, easing: 'ease-out-quart', once: true, offset: 60 });</script>
+</body>
+</html>

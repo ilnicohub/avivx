@@ -1,0 +1,1472 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVIVX — Il Gestionale per Saloni e Centri Estetici</title>
+    <meta name="description" content="AVIVX è il gestionale professionale per saloni di parrucchieri, centri estetici e saloni di bellezza. Agenda, clienti, fatture, dipendenti e molto altro.">
+    <meta name="keywords" content="gestionale salone, software parrucchiere, gestionale estetica, agenda appuntamenti salone, software centro estetico">
+    <meta property="og:title" content="AVIVX — Il Gestionale per Saloni e Centri Estetici">
+    <meta property="og:description" content="Gestisci appuntamenti, clienti, fatture e dipendenti con un'unica piattaforma professionale.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#home" class="nav-logo">
+                <span class="logo-mark">✦</span>
+                <span class="logo-name">AVIVX</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#funzionalita" class="nav-link">Funzionalità</a>
+                <a href="#avivxai" class="nav-link">AVIVX AI</a>
+                <a href="#prezzi" class="nav-link">Prezzi</a>
+                <a href="#testimonianze" class="nav-link">Recensioni</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contatto" class="nav-cta">Richiedi una Demo</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Apri menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-pulse"></span>
+                    Software professionale per il settore beauty
+                </div>
+                <h1 class="hero-title">
+                    Il gestionale completo<br>per il tuo salone
+                </h1>
+                <p class="hero-subtitle">
+                    AVIVX è la piattaforma tutto-in-uno per saloni di parrucchieri, centri estetici e saloni di bellezza. Agenda, clienti, fatture, dipendenti e molto altro — tutto a portata di clic.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contatto" class="btn btn-hero btn-lg">
+                        Richiedi una Demo Gratuita
+                        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </a>
+                    <a href="#preview" class="btn btn-ghost btn-lg">
+                        Guarda l'anteprima
+                    </a>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-pill">✓ Demo personalizzata gratuita</div>
+                    <div class="trust-pill">✓ Setup guidato dal team</div>
+                    <div class="trust-pill">✓ Assistenza in italiano</div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- App Mockup -->
+                <div class="app-mockup">
+                    <div class="mockup-window">
+                        <div class="mockup-titlebar">
+                            <div class="mockup-dots">
+                                <span class="dot dot-r"></span>
+                                <span class="dot dot-y"></span>
+                                <span class="dot dot-g"></span>
+                            </div>
+                            <div class="mockup-url">app.avivx.it/agenda</div>
+                        </div>
+                        <div class="mockup-body">
+
+                            <!-- SIDEBAR -->
+                            <div class="mockup-sidebar">
+                                <div class="ms-logo"><span style="color:#F59E0B">✦</span> AVIVX</div>
+                                <div class="ms-section-label">Principale</div>
+                                <div class="ms-item ms-active">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                                    Dashboard
+                                </div>
+                                <div class="ms-item ms-active-sub">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 2v4M16 2v4M3 10h18" stroke="currentColor" stroke-width="2"/></svg>
+                                    Agenda
+                                </div>
+                                <div class="ms-section-label">Gestione</div>
+                                <div class="ms-item">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                    Clienti
+                                </div>
+                                <div class="ms-item">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+                                    Promemoria
+                                </div>
+                                <div class="ms-section-label">Finanze</div>
+                                <div class="ms-item">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                                    Cassa
+                                </div>
+                                <div class="ms-item">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                                    Fatture
+                                </div>
+                            </div>
+
+                            <!-- MAIN -->
+                            <div class="mockup-main">
+                                <!-- Toolbar -->
+                                <div class="mm-toolbar">
+                                    <div class="mm-toolbar-left">
+                                        <button class="mm-nav-btn">‹</button>
+                                        <span class="mm-curr-date">Dom 4 Maggio 2026</span>
+                                        <button class="mm-nav-btn">›</button>
+                                        <button class="mm-today-btn">Oggi</button>
+                                    </div>
+                                    <div class="mm-toolbar-right">
+                                        <div class="mm-view-tabs">
+                                            <button class="mm-view-tab mm-view-active">Giorno</button>
+                                            <button class="mm-view-tab">Settimana</button>
+                                        </div>
+                                        <button class="mm-btn-primary">
+                                            <svg width="10" height="10" viewBox="0 0 20 20" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-width="2.5" d="M10 5v10M5 10h10"/></svg>
+                                            Nuovo
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Lista appuntamenti -->
+                                <div class="mm-apt-list">
+                                    <div class="mm-apt-item">
+                                        <div class="mm-apt-accent" style="--apt-c:#263589"></div>
+                                        <div class="mm-apt-time">09:00</div>
+                                        <div class="mm-apt-info">
+                                            <div class="mm-apt-name">Lucia Romano</div>
+                                            <div class="mm-apt-meta">Taglio + Piega · Giulia R. · 60 min</div>
+                                        </div>
+                                        <span class="mm-apt-badge mm-badge-done">Completato</span>
+                                    </div>
+                                    <div class="mm-apt-item">
+                                        <div class="mm-apt-accent" style="--apt-c:#059669"></div>
+                                        <div class="mm-apt-time">10:00</div>
+                                        <div class="mm-apt-info">
+                                            <div class="mm-apt-name">Marco Bianchi</div>
+                                            <div class="mm-apt-meta">Colorazione · Marco B. · 90 min</div>
+                                        </div>
+                                        <span class="mm-apt-badge mm-badge-done">Completato</span>
+                                    </div>
+                                    <div class="mm-apt-item" style="border-left: none; box-shadow: 0 0 0 2px rgba(38,53,137,0.2);">
+                                        <div class="mm-apt-accent" style="--apt-c:#3C4EAA; width:5px"></div>
+                                        <div class="mm-apt-time">12:00</div>
+                                        <div class="mm-apt-info">
+                                            <div class="mm-apt-name">Sara Ferrari</div>
+                                            <div class="mm-apt-meta">Manicure · Sara F. · 45 min</div>
+                                        </div>
+                                        <span class="mm-apt-badge mm-badge-pend">In corso</span>
+                                    </div>
+                                    <div class="mm-apt-item">
+                                        <div class="mm-apt-accent" style="--apt-c:#0284C7"></div>
+                                        <div class="mm-apt-time">14:00</div>
+                                        <div class="mm-apt-info">
+                                            <div class="mm-apt-name">Elena Conti</div>
+                                            <div class="mm-apt-meta">Trattamento viso · Giulia R. · 60 min</div>
+                                        </div>
+                                        <span class="mm-apt-badge mm-badge-later">Confermato</span>
+                                    </div>
+                                    <div class="mm-apt-item">
+                                        <div class="mm-apt-accent" style="--apt-c:#7C3AED"></div>
+                                        <div class="mm-apt-time">15:30</div>
+                                        <div class="mm-apt-info">
+                                            <div class="mm-apt-name">Anna Verdi</div>
+                                            <div class="mm-apt-meta">Semipermanente · Sara F. · 30 min</div>
+                                        </div>
+                                        <span class="mm-apt-badge mm-badge-later">Confermato</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="floating-card fc-top">
+                        <span class="fc-emoji">📈</span>
+                        <div>
+                            <div class="fc-val">+18%</div>
+                            <div class="fc-lbl">Fatturato questo mese</div>
+                        </div>
+                    </div>
+                    <div class="floating-card fc-bottom">
+                        <span class="fc-emoji">👥</span>
+                        <div>
+                            <div class="fc-val">31</div>
+                            <div class="fc-lbl">Nuovi clienti</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats-bar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up">
+                    <div class="stat-val">500+</div>
+                    <div class="stat-lbl">Saloni attivi</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item" data-aos="fade-up">
+                    <div class="stat-val">2M+</div>
+                    <div class="stat-lbl">Appuntamenti gestiti</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item" data-aos="fade-up">
+                    <div class="stat-val">98%</div>
+                    <div class="stat-lbl">Clienti soddisfatti</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item" data-aos="fade-up">
+                    <div class="stat-val">24/7</div>
+                    <div class="stat-lbl">Sempre disponibile</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features" id="funzionalita">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">Funzionalità</div>
+                <h2 class="section-title">Tutto ciò di cui hai bisogno,<br>in un unico posto</h2>
+                <p class="section-subtitle">AVIVX raccoglie in una piattaforma tutti gli strumenti per gestire il tuo salone in modo efficiente e professionale — senza doversi destreggiare tra decine di applicazioni diverse.</p>
+            </div>
+            <div class="features-grid">
+
+                <div class="feat-card feat-large" data-aos="fade-up">
+                    <div class="feat-icon-wrap">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M8 2v4M16 2v4M3 10h18" stroke="currentColor" stroke-width="1.5"/><rect x="7" y="13" width="2" height="2" rx="0.5" fill="currentColor"/><rect x="11" y="13" width="2" height="2" rx="0.5" fill="currentColor"/><rect x="7" y="17" width="2" height="2" rx="0.5" fill="currentColor"/><rect x="11" y="17" width="2" height="2" rx="0.5" fill="currentColor"/><rect x="15" y="13" width="2" height="2" rx="0.5" fill="currentColor"/></svg>
+                    </div>
+                    <h3>Agenda Appuntamenti</h3>
+                    <p>Visualizza, crea e gestisci gli appuntamenti con una vista giornaliera, settimanale e mensile. Promemoria automatici inviati ai clienti via notifica push.</p>
+                    <ul class="feat-list">
+                        <li>Prenotazioni in tempo reale</li>
+                        <li>Gestione multi-operatore</li>
+                        <li>Promemoria automatici via WhatsApp</li>
+                        <li>Colori diversi per ogni cliente</li>
+                        <li>Blocco ore, pause e ferie</li>
+                    </ul>
+                </div>
+
+                <div class="feat-card" data-aos="fade-up">
+                    <div class="feat-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M5 20a7 7 0 0 1 14 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Schede Clienti</h3>
+                    <p>Ogni cliente ha la sua scheda completa: storico appuntamenti, servizi effettuati, note personalizzate, prodotti preferiti e molto altro.</p>
+                </div>
+
+                <div class="feat-card" data-aos="fade-up">
+                    <div class="feat-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" stroke-width="1.5"/><path d="M14 2v6h6M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Fatturazione</h3>
+                    <p>Genera fatture e ricevute professionali in pochi secondi. Tieni traccia dei pagamenti, degli incassi e degli insoluti.</p>
+                </div>
+
+                <div class="feat-card" data-aos="fade-up">
+                    <div class="feat-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="9" cy="7" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M2 20a7 7 0 0 1 11.95-4.95" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M20 13v4M20 21v.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="17" r="4" stroke="currentColor" stroke-width="1.5"/></svg>
+                    </div>
+                    <h3>Gestione Dipendenti</h3>
+                    <p>Monitora le ore lavorative, le assenze e le performance di ogni operatore. Ogni collaboratore ha il suo accesso personale.</p>
+                </div>
+
+                <div class="feat-card" data-aos="fade-up">
+                    <div class="feat-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 12V22H4V12M22 7H2v5h20V7zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Gift Card Digitali</h3>
+                    <p>Crea e gestisci gift card digitali. Aumenta le vendite con buoni regalo personalizzati, perfetti per le festività.</p>
+                </div>
+
+                <div class="feat-card" data-aos="fade-up">
+                    <div class="feat-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke="currentColor" stroke-width="1.5"/></svg>
+                    </div>
+                    <h3>Magazzino</h3>
+                    <p>Tieni sotto controllo le scorte dei prodotti. Avvisi automatici quando le giacenze scendono sotto la soglia minima. Gestione fornitori inclusa.</p>
+                </div>
+
+                <div class="feat-card" data-aos="fade-up">
+                    <div class="feat-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 10h20" stroke="currentColor" stroke-width="1.5"/></svg>
+                    </div>
+                    <h3>Cassa & Prima Nota</h3>
+                    <p>Registra entrate e uscite, gestisci la cassa giornaliera e mantieni un registro contabile sempre aggiornato e accessibile.</p>
+                </div>
+
+                <div class="feat-card" data-aos="fade-up">
+                    <div class="feat-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2l2 5h5l-4 3 1.5 5L12 12l-4.5 3L9 10 5 7h5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Pacchetti Servizi</h3>
+                    <p>Crea pacchetti prepagati di servizi. Fidelizza i clienti con offerte vantaggiose e traccia automaticamente l'utilizzo delle sessioni.</p>
+                </div>
+
+                <div class="feat-card feat-large feat-dark" data-aos="fade-up">
+                    <div class="feat-icon-wrap feat-icon-light">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="2" y="10" width="4" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="9" y="6" width="4" height="14" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="16" y="2" width="4" height="18" rx="1" stroke="currentColor" stroke-width="1.5"/></svg>
+                    </div>
+                    <h3>Dashboard & Statistiche</h3>
+                    <p>Una vista completa delle performance del tuo salone: fatturato, appuntamenti, nuovi clienti, servizi più richiesti. Tutti i dati aggiornati in tempo reale per prendere decisioni migliori.</p>
+                    <ul class="feat-list feat-list-light">
+                        <li>Report mensili e annuali</li>
+                        <li>Statistiche per operatore</li>
+                        <li>Grafici interattivi</li>
+                        <li>Export dati in CSV</li>
+                    </ul>
+                </div>
+
+                <div class="feat-card" data-aos="fade-up">
+                    <div class="feat-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="5" y="2" width="14" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M12 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>App Mobile (PWA)</h3>
+                    <p>Funziona su smartphone come una vera app, anche offline. Nessun download dall'App Store richiesto — si installa direttamente dal browser.</p>
+                </div>
+
+                <div class="feat-card" data-aos="fade-up">
+                    <div class="feat-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Notifiche Push</h3>
+                    <p>Invia promemoria di appuntamenti, promozioni e comunicazioni direttamente sullo smartphone dei tuoi clienti, anche senza email.</p>
+                </div>
+
+                <div class="feat-card" data-aos="fade-up">
+                    <div class="feat-icon-wrap">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Backup Automatico</h3>
+                    <p>I tuoi dati sono al sicuro con backup giornalieri automatici su server protetti. Ripristino rapido in qualsiasi momento.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PREVIEW ===== -->
+    <section class="preview" id="preview">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">Anteprima</div>
+                <h2 class="section-title">Un'interfaccia pensata<br>per chi lavora davvero</h2>
+                <p class="section-subtitle">Niente complicazioni inutili. AVIVX è intuitivo, veloce e ottimizzato per l'uso quotidiano in salone — anche per chi non è esperto di tecnologia.</p>
+            </div>
+            <div class="preview-tabs" data-aos="fade-up">
+                <button class="ptab ptab-active" data-tab="agenda">📅 Agenda</button>
+                <button class="ptab" data-tab="clienti">👥 Clienti</button>
+                <button class="ptab" data-tab="dashboard">📊 Dashboard</button>
+                <button class="ptab" data-tab="fatture">💶 Fatturazione</button>
+                <button class="ptab" data-tab="magazzino">📦 Magazzino</button>
+                <button class="ptab" data-tab="giftcard">🎁 Gift Card</button>
+                <button class="ptab" data-tab="cassa">💰 Cassa</button>
+            </div>
+
+            <!-- AGENDA TAB -->
+            <div class="ptab-panel ptab-panel-active" id="panel-agenda">
+                <div class="screen-frame">
+                    <div class="screen-bar">
+                        <div class="screen-dots"><span></span><span></span><span></span></div>
+                        <div class="screen-url">app.avivx.it/agenda</div>
+                    </div>
+                    <div class="screen-content">
+                        <div class="scr-header">
+                            <span class="scr-title">📅 Agenda</span>
+                            <div class="scr-actions">
+                                <button class="scr-btn">‹ Ieri</button>
+                                <span class="scr-date">Lunedì 4 Maggio 2026</span>
+                                <button class="scr-btn">Domani ›</button>
+                                <button class="scr-btn-p">+ Nuovo appuntamento</button>
+                            </div>
+                        </div>
+                        <div class="agenda-view">
+                            <div class="agenda-times">
+                                <div>09:00</div><div>10:00</div><div>11:00</div>
+                                <div>12:00</div><div>13:00</div><div>14:00</div><div>15:00</div>
+                            </div>
+                            <div class="agenda-cols">
+                                <div class="agenda-col">
+                                    <div class="acol-header">Operatore 1</div>
+                                    <div class="acol-body">
+                                        <div class="a-block" style="top:0;height:70px;background:#F59E0B"><b>Giulia R.</b><br><small>Taglio + Piega</small></div>
+                                        <div class="a-block" style="top:105px;height:100px;background:#EC4899"><b>Marco B.</b><br><small>Colorazione</small></div>
+                                        <div class="a-block" style="top:245px;height:70px;background:#7C3AED"><b>Sara F.</b><br><small>Piega</small></div>
+                                    </div>
+                                </div>
+                                <div class="agenda-col">
+                                    <div class="acol-header">Operatore 2</div>
+                                    <div class="acol-body">
+                                        <div class="a-block" style="top:35px;height:90px;background:#059669"><b>Elena C.</b><br><small>Trattamento viso</small></div>
+                                        <div class="a-block" style="top:175px;height:70px;background:#0284C7"><b>Laura M.</b><br><small>Manicure</small></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Lista appuntamenti per mobile -->
+                        <div class="agenda-mobile-list">
+                            <div class="aml-item">
+                                <div class="aml-accent" style="background:#F59E0B"></div>
+                                <div class="aml-time">09:00</div>
+                                <div class="aml-info">
+                                    <div class="aml-name">Giulia R.</div>
+                                    <div class="aml-svc">Taglio + Piega · 60 min</div>
+                                </div>
+                            </div>
+                            <div class="aml-item">
+                                <div class="aml-accent" style="background:#059669"></div>
+                                <div class="aml-time">09:30</div>
+                                <div class="aml-info">
+                                    <div class="aml-name">Elena C.</div>
+                                    <div class="aml-svc">Trattamento viso · 90 min</div>
+                                </div>
+                            </div>
+                            <div class="aml-item">
+                                <div class="aml-accent" style="background:#EC4899"></div>
+                                <div class="aml-time">10:45</div>
+                                <div class="aml-info">
+                                    <div class="aml-name">Marco B.</div>
+                                    <div class="aml-svc">Colorazione · 100 min</div>
+                                </div>
+                            </div>
+                            <div class="aml-item">
+                                <div class="aml-accent" style="background:#0284C7"></div>
+                                <div class="aml-time">12:25</div>
+                                <div class="aml-info">
+                                    <div class="aml-name">Laura M.</div>
+                                    <div class="aml-svc">Manicure · 70 min</div>
+                                </div>
+                            </div>
+                            <div class="aml-item">
+                                <div class="aml-accent" style="background:#7C3AED"></div>
+                                <div class="aml-time">13:35</div>
+                                <div class="aml-info">
+                                    <div class="aml-name">Sara F.</div>
+                                    <div class="aml-svc">Piega · 70 min</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Vista lista per mobile -->
+                        <div class="agenda-mobile-list">
+                            <div class="aml-item">
+                                <div class="aml-accent" style="background:#F59E0B"></div>
+                                <div class="aml-time">09:00</div>
+                                <div class="aml-info">
+                                    <div class="aml-name">Giulia R. — Taglio + Piega</div>
+                                    <div class="aml-svc">Operatore 1 · 60 min</div>
+                                </div>
+                            </div>
+                            <div class="aml-item">
+                                <div class="aml-accent" style="background:#059669"></div>
+                                <div class="aml-time">09:30</div>
+                                <div class="aml-info">
+                                    <div class="aml-name">Elena C. — Trattamento viso</div>
+                                    <div class="aml-svc">Operatore 2 · 90 min</div>
+                                </div>
+                            </div>
+                            <div class="aml-item">
+                                <div class="aml-accent" style="background:#EC4899"></div>
+                                <div class="aml-time">11:00</div>
+                                <div class="aml-info">
+                                    <div class="aml-name">Marco B. — Colorazione</div>
+                                    <div class="aml-svc">Operatore 1 · 100 min</div>
+                                </div>
+                            </div>
+                            <div class="aml-item">
+                                <div class="aml-accent" style="background:#0284C7"></div>
+                                <div class="aml-time">12:00</div>
+                                <div class="aml-info">
+                                    <div class="aml-name">Laura M. — Manicure</div>
+                                    <div class="aml-svc">Operatore 2 · 70 min</div>
+                                </div>
+                            </div>
+                            <div class="aml-item">
+                                <div class="aml-accent" style="background:#7C3AED"></div>
+                                <div class="aml-time">14:30</div>
+                                <div class="aml-info">
+                                    <div class="aml-name">Sara F. — Piega</div>
+                                    <div class="aml-svc">Operatore 1 · 45 min</div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Promemoria WhatsApp automatico -->
+                        <div class="wa-reminder-strip">
+                            <div class="wa-icon-wrap">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zm-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884z"/></svg>
+                            </div>
+                            <div class="wa-content">
+                                <div class="wa-label">Promemoria inviato a <strong>Lucia Romano</strong></div>
+                                <div class="wa-msg">"Ciao Lucia! Ti ricordiamo il tuo appuntamento domani alle 09:00 con Giulia R. — AVIVX 💙"</div>
+                            </div>
+                            <span class="wa-sent">✓ Inviato</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CLIENTI TAB -->
+            <div class="ptab-panel" id="panel-clienti">
+                <div class="screen-frame">
+                    <div class="screen-bar">
+                        <div class="screen-dots"><span></span><span></span><span></span></div>
+                        <div class="screen-url">app.avivx.it/clienti</div>
+                    </div>
+                    <div class="screen-content">
+                        <div class="scr-header">
+                            <span class="scr-title">👥 Clienti</span>
+                            <div class="scr-actions">
+                                <input class="scr-search" placeholder="🔍  Cerca cliente..." type="text" readonly>
+                                <button class="scr-btn-p">+ Nuovo cliente</button>
+                            </div>
+                        </div>
+                        <div class="clients-table">
+                            <div class="ct-head">
+                                <span>Nome</span><span>Telefono</span><span>Ultimo appuntamento</span><span>Visite</span><span>Stato</span>
+                            </div>
+                            <div class="ct-row"><div class="ct-name"><span class="ct-av" style="background:#263589">GR</span>Giulia Rossi</div><div>+39 333 123 4567</div><div>04/05/2026</div><div>47</div><div><span class="badge-ok">Attiva</span></div></div>
+                            <div class="ct-row"><div class="ct-name"><span class="ct-av" style="background:#059669">MB</span>Marco Bianchi</div><div>+39 347 987 6543</div><div>28/04/2026</div><div>23</div><div><span class="badge-ok">Attivo</span></div></div>
+                            <div class="ct-row"><div class="ct-name"><span class="ct-av" style="background:#0284C7">SF</span>Sara Ferrari</div><div>+39 320 456 7890</div><div>04/05/2026</div><div>12</div><div><span class="badge-ok">Attiva</span></div></div>
+                            <div class="ct-row"><div class="ct-name"><span class="ct-av" style="background:#D97706">EC</span>Elena Conti</div><div>+39 388 234 5678</div><div>01/05/2026</div><div>8</div><div><span class="badge-new">Nuova</span></div></div>
+                            <div class="ct-row"><div class="ct-name"><span class="ct-av" style="background:#7C3AED">LM</span>Laura Marini</div><div>+39 366 789 0123</div><div>03/05/2026</div><div>31</div><div><span class="badge-ok">Attiva</span></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DASHBOARD TAB -->
+            <div class="ptab-panel" id="panel-dashboard">
+                <div class="screen-frame">
+                    <div class="screen-bar">
+                        <div class="screen-dots"><span></span><span></span><span></span></div>
+                        <div class="screen-url">app.avivx.it/dashboard</div>
+                    </div>
+                    <div class="screen-content">
+                        <div class="scr-header">
+                            <span class="scr-title">📊 Dashboard</span>
+                            <span class="scr-date">Maggio 2026</span>
+                        </div>
+                        <div class="dash-kpi">
+                            <div class="kpi-card"><div class="kpi-lbl">Fatturato mese</div><div class="kpi-val">€ 8.420</div><div class="kpi-trend up">▲ +18% vs aprile</div></div>
+                            <div class="kpi-card"><div class="kpi-lbl">Appuntamenti</div><div class="kpi-val">284</div><div class="kpi-trend up">▲ +24</div></div>
+                            <div class="kpi-card"><div class="kpi-lbl">Nuovi clienti</div><div class="kpi-val">31</div><div class="kpi-trend up">▲ questo mese</div></div>
+                            <div class="kpi-card"><div class="kpi-lbl">Scontrino medio</div><div class="kpi-val">€ 42</div><div class="kpi-trend neutral">→ stabile</div></div>
+                        </div>
+                        <div class="dash-chart-area">
+                            <div class="dca-title">Andamento fatturato — ultimi 6 mesi</div>
+                            <div class="chart-bars">
+                                <div class="bar-wrap"><div class="bar-fill" style="height:46%"></div><span>Dic</span></div>
+                                <div class="bar-wrap"><div class="bar-fill" style="height:55%"></div><span>Gen</span></div>
+                                <div class="bar-wrap"><div class="bar-fill" style="height:48%"></div><span>Feb</span></div>
+                                <div class="bar-wrap"><div class="bar-fill" style="height:66%"></div><span>Mar</span></div>
+                                <div class="bar-wrap"><div class="bar-fill" style="height:76%"></div><span>Apr</span></div>
+                                <div class="bar-wrap"><div class="bar-fill bar-active" style="height:91%"></div><span>Mag</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FATTURE TAB -->
+            <div class="ptab-panel" id="panel-fatture">
+                <div class="screen-frame">
+                    <div class="screen-bar">
+                        <div class="screen-dots"><span></span><span></span><span></span></div>
+                        <div class="screen-url">app.avivx.it/fatture</div>
+                    </div>
+                    <div class="screen-content">
+                        <div class="scr-header">
+                            <span class="scr-title">&#x1F4C4; Registro Fatture</span>
+                            <div class="scr-actions">
+                                <button class="scr-btn">Acquisti</button>
+                                <button class="scr-btn">Vendite</button>
+                                <button class="scr-btn-p">+ Nuova fattura</button>
+                            </div>
+                        </div>
+                        <!-- Stats bar fatture -->
+                        <div class="inv-stats">
+                            <div class="inv-stat"><div class="inv-stat-lbl"><svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg> Fatture totali</div><div class="inv-stat-val">48</div></div>
+                            <div class="inv-stat"><div class="inv-stat-lbl"><svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 100 4 2 2 0 000-4z"/></svg> Acquisti</div><div class="inv-stat-val inv-stat-danger">€ 3.240</div></div>
+                            <div class="inv-stat"><div class="inv-stat-lbl"><svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Vendite</div><div class="inv-stat-val inv-stat-success">€ 8.420</div></div>
+                            <div class="inv-stat"><div class="inv-stat-lbl"><svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Da pagare</div><div class="inv-stat-val inv-stat-warn">€ 890</div></div>
+                        </div>
+                        <!-- Tabella fatture stile gestionale -->
+                        <div class="invoice-table">
+                            <div class="inv-head">
+                                <span>N. Fattura</span><span>Data</span><span>Fornitore / Dest.</span><span>Tipo</span><span>Totale</span><span>Stato</span>
+                            </div>
+                            <div class="inv-row">
+                                <div class="inv-num">#2026-084</div>
+                                <div>04/05/2026</div>
+                                <div>L'Oréal Italia S.r.l.</div>
+                                <div><span class="type-badge type-acquisto">Acquisto</span></div>
+                                <div class="inv-amount">€ 420,00</div>
+                                <div><span class="paid-badge unpaid"><svg width="12" height="12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01"/></svg>Da pagare</span></div>
+                            </div>
+                            <div class="inv-row">
+                                <div class="inv-num">#2026-083</div>
+                                <div>03/05/2026</div>
+                                <div>Giulia Rossi</div>
+                                <div><span class="type-badge type-vendita">Vendita</span></div>
+                                <div class="inv-amount">€ 85,00</div>
+                                <div><span class="paid-badge paid"><svg width="12" height="12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Incassata</span></div>
+                            </div>
+                            <div class="inv-row inv-row-warn">
+                                <div class="inv-num">#2026-082</div>
+                                <div>01/05/2026</div>
+                                <div>Wella Professionals</div>
+                                <div><span class="type-badge type-acquisto">Acquisto</span></div>
+                                <div class="inv-amount">€ 890,00</div>
+                                <div><span class="paid-badge unpaid"><svg width="12" height="12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01"/></svg>Da pagare</span><span class="due-info overdue">Scaduta 02/05/2026</span></div>
+                            </div>
+                            <div class="inv-row">
+                                <div class="inv-num">#2026-081</div>
+                                <div>28/04/2026</div>
+                                <div>Marco Bianchi</div>
+                                <div><span class="type-badge type-vendita">Vendita</span></div>
+                                <div class="inv-amount">€ 120,00</div>
+                                <div><span class="paid-badge paid"><svg width="12" height="12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Incassata</span></div>
+                            </div>
+                            <div class="inv-row">
+                                <div class="inv-num">#2026-080</div>
+                                <div>26/04/2026</div>
+                                <div>Schwarzkopf GmbH</div>
+                                <div><span class="type-badge type-acquisto">Acquisto</span></div>
+                                <div class="inv-amount">€ 1.930,00</div>
+                                <div><span class="paid-badge paid"><svg width="12" height="12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>Pagata</span></div>
+                            </div>
+                        </div>
+                        <!-- Alert scadenza -->
+                        <div class="inv-due-alert">
+                            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4.5c-.77-.833-2.694-.833-3.464 0L3.34 16.5c-.77.833.192 2.5 1.732 2.5z"/></svg>
+                            <span><strong>1 fattura scaduta</strong> da pagare — Wella Professionals</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAGAZZINO TAB -->
+            <div class="ptab-panel" id="panel-magazzino">
+                <div class="screen-frame">
+                    <div class="screen-bar">
+                        <div class="screen-dots"><span></span><span></span><span></span></div>
+                        <div class="screen-url">app.avivx.it/magazzino</div>
+                    </div>
+                    <div class="screen-content">
+                        <div class="scr-header">
+                            <span class="scr-title">📦 Magazzino</span>
+                            <div class="scr-actions">
+                                <input class="scr-search" placeholder="🔍  Cerca prodotto..." type="text" readonly>
+                                <button class="scr-btn-p">+ Aggiungi prodotto</button>
+                            </div>
+                        </div>
+                        <div class="warehouse-table">
+                            <div class="wh-head">
+                                <span>Prodotto</span><span>Fornitore</span><span>Scorta</span><span>Min.</span><span>Stato</span>
+                            </div>
+                            <div class="wh-row"><div class="wh-name">Shampoo Volumizzante 500ml</div><div>L'Oréal</div><div>12 pz</div><div>5 pz</div><div><span class="badge-ok">OK</span></div></div>
+                            <div class="wh-row wh-alert"><div class="wh-name">Maschera Idratante 250ml</div><div>Wella</div><div>3 pz</div><div>5 pz</div><div><span class="badge-warn">Scorte basse</span></div></div>
+                            <div class="wh-row"><div class="wh-name">Tinta N° 4.3 Chocolate</div><div>Schwarzkopf</div><div>24 pz</div><div>10 pz</div><div><span class="badge-ok">OK</span></div></div>
+                            <div class="wh-row wh-alert"><div class="wh-name">Olio Argan 100ml</div><div>Moroccanoil</div><div>1 pz</div><div>3 pz</div><div><span class="badge-warn">Scorte basse</span></div></div>
+                            <div class="wh-row"><div class="wh-name">Balsamo Nutriente 400ml</div><div>Kerastase</div><div>8 pz</div><div>4 pz</div><div><span class="badge-ok">OK</span></div></div>
+                        </div>
+                        <div class="wh-alert-banner">
+                            <span>⚠️</span>
+                            <span><strong>2 prodotti</strong> hanno le scorte sotto la soglia minima — considera di riordinare presto.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- GIFT CARD TAB -->
+            <div class="ptab-panel" id="panel-giftcard">
+                <div class="screen-frame">
+                    <div class="screen-bar">
+                        <div class="screen-dots"><span></span><span></span><span></span></div>
+                        <div class="screen-url">app.avivx.it/gift-cards</div>
+                    </div>
+                    <div class="screen-content">
+                        <div class="scr-header">
+                            <span class="scr-title">🎁 Gift Card</span>
+                            <div class="scr-actions">
+                                <input class="scr-search" placeholder="🔍  Cerca codice o destinatario..." type="text" readonly>
+                                <button class="scr-btn-p">+ Nuova Gift Card</button>
+                            </div>
+                        </div>
+                        <!-- Statistiche gift card -->
+                        <div class="gc-stats">
+                            <div class="gc-stat"><div class="gc-stat-val">24</div><div class="gc-stat-lbl">Totale emesse</div></div>
+                            <div class="gc-stat gc-stat-green"><div class="gc-stat-val">17</div><div class="gc-stat-lbl">Attive</div></div>
+                            <div class="gc-stat gc-stat-blue"><div class="gc-stat-val">€ 1.840</div><div class="gc-stat-lbl">Valore totale</div></div>
+                            <div class="gc-stat gc-stat-purple"><div class="gc-stat-val">€ 620</div><div class="gc-stat-lbl">Saldo residuo</div></div>
+                        </div>
+                        <!-- Tabella gift card -->
+                        <div class="gc-table">
+                            <div class="gc-head">
+                                <span>Codice</span><span>Destinatario</span><span>Acquirente</span><span>Valore</span><span>Saldo</span><span>Stato</span>
+                            </div>
+                            <div class="gc-row"><div class="gc-code">GC-20261A4F</div><div><div class="gc-name">Marta Verdi</div><div class="gc-phone">+39 333 456 7890</div></div><div>Lucia Romano</div><div class="gc-val">€ 100</div><div class="gc-bal gc-bal-full">€ 100</div><div><span class="badge-ok">Attiva</span></div></div>
+                            <div class="gc-row"><div class="gc-code">GC-2026B8E2</div><div><div class="gc-name">Giorgio Neri</div><div class="gc-phone">+39 347 234 5678</div></div><div>Sara Ferrari</div><div class="gc-val">€ 50</div><div class="gc-bal gc-bal-partial">€ 20</div><div><span class="badge-gc-partial">Parz. usata</span></div></div>
+                            <div class="gc-row"><div class="gc-code">GC-2026C3D9</div><div><div class="gc-name">Anna Rossi</div><div class="gc-phone">+39 366 789 0123</div></div><div>Marco Bianchi</div><div class="gc-val">€ 150</div><div class="gc-bal gc-bal-full">€ 150</div><div><span class="badge-ok">Attiva</span></div></div>
+                            <div class="gc-row"><div class="gc-code">GC-2026D7F1</div><div><div class="gc-name">Elena Blu</div><div class="gc-phone">—</div></div><div>Giulia Rossi</div><div class="gc-val">€ 75</div><div class="gc-bal gc-bal-zero">€ 0</div><div><span class="badge-gc-used">Esaurita</span></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CASSA TAB -->
+            <div class="ptab-panel" id="panel-cassa">
+                <div class="screen-frame">
+                    <div class="screen-bar">
+                        <div class="screen-dots"><span></span><span></span><span></span></div>
+                        <div class="screen-url">app.avivx.it/cassa</div>
+                    </div>
+                    <div class="screen-content">
+                        <div class="scr-header">
+                            <span class="scr-title">&#x1F4B0; Cassa</span>
+                            <div class="scr-actions">
+                                <button class="scr-btn">‹ Ieri</button>
+                                <span class="scr-date">Lunedì 4 Maggio 2026</span>
+                                <button class="scr-btn">Domani ›</button>
+                                <button class="scr-btn-p"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24" style="display:inline-block;vertical-align:-2px"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg> Report</button>
+                            </div>
+                        </div>
+                        <!-- Stats row cassa -->
+                        <div class="cassa-stats">
+                            <div class="cs-box cs-primary">
+                                <div class="cs-icon-svg"><svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+                                <div class="cs-data"><div class="cs-val">€ 555,00</div><div class="cs-lbl">Incasso totale</div></div>
+                            </div>
+                            <div class="cs-box">
+                                <div class="cs-icon-svg"><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg></div>
+                                <div class="cs-data"><div class="cs-val">€ 310,00</div><div class="cs-lbl">Contanti</div></div>
+                            </div>
+                            <div class="cs-box">
+                                <div class="cs-icon-svg"><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg></div>
+                                <div class="cs-data"><div class="cs-val">€ 195,00</div><div class="cs-lbl">Carta</div></div>
+                            </div>
+                            <div class="cs-box">
+                                <div class="cs-icon-svg"><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/></svg></div>
+                                <div class="cs-data"><div class="cs-val">€ 50,00</div><div class="cs-lbl">Gift Card</div></div>
+                            </div>
+                            <div class="cs-box">
+                                <div class="cs-icon-svg" style="font-size:14px;font-weight:700;color:var(--gray-400);">#</div>
+                                <div class="cs-data"><div class="cs-val">8</div><div class="cs-lbl">Transazioni</div></div>
+                            </div>
+                        </div>
+                        <!-- Layout due colonne: Da incassare + Transazioni -->
+                        <div class="cassa-layout">
+                            <div class="cassa-col">
+                                <div class="cassa-col-title">Da Incassare <span class="cassa-badge">3</span></div>
+                                <div class="pending-item-mock">
+                                    <div class="pi-av" style="background:#F59E0B">GR</div>
+                                    <div class="pi-info"><div class="pi-name">Giulia R.</div><div class="pi-svc">Taglio + Piega · Giulia R.</div></div>
+                                    <div class="pi-right"><div class="pi-price">€ 85</div><span class="pi-btn">Incassa</span></div>
+                                </div>
+                                <div class="pending-item-mock">
+                                    <div class="pi-av" style="background:#059669">EC</div>
+                                    <div class="pi-info"><div class="pi-name">Elena C.</div><div class="pi-svc">Trattamento viso · Giulia R.</div></div>
+                                    <div class="pi-right"><div class="pi-price">€ 95</div><span class="pi-btn">Incassa</span></div>
+                                </div>
+                                <div class="pending-item-mock">
+                                    <div class="pi-av" style="background:#EC4899">MB</div>
+                                    <div class="pi-info"><div class="pi-name">Marco B.</div><div class="pi-svc">Colorazione · Marco B.</div></div>
+                                    <div class="pi-right"><div class="pi-price">€ 120</div><span class="pi-btn">Incassa</span></div>
+                                </div>
+                            </div>
+                            <div class="cassa-col">
+                                <div class="cassa-col-title">Transazioni del Giorno <span class="cassa-badge cassa-badge-green">8</span></div>
+                                <div class="tx-row"><span class="tx-time">09:42</span><div class="tx-client"><b>Lucia Romano</b><small>Taglio + Piega</small></div><div class="tx-amount">€ 75,00</div><span class="tx-method"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg><span class="pay-cash">Contanti</span></span></div>
+                                <div class="tx-row"><span class="tx-time">10:15</span><div class="tx-client"><b>Sara Ferrari</b><small>Manicure</small></div><div class="tx-amount">€ 45,00</div><span class="tx-method"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/></svg><span class="pay-gift">Gift Card</span></span></div>
+                                <div class="tx-row"><span class="tx-time">11:30</span><div class="tx-client"><b>Anna Verdi</b><small>Semipermanente</small></div><div class="tx-amount">€ 40,00</div><span class="tx-method"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg><span class="pay-card">Carta</span></span></div>
+                                <div class="tx-row"><span class="tx-time">13:00</span><div class="tx-client"><b>Laura Marini</b><small>Colorazione</small></div><div class="tx-amount">€ 120,00</div><span class="tx-method"><svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg><span class="pay-card">Carta</span></span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== AVIVXAI ===== -->
+    <section class="avivxai-section" id="avivxai">
+        <div class="ai-glow-bg" aria-hidden="true"></div>
+        <div class="container">
+            <div class="avivxai-inner">
+
+                <!-- Colonna sinistra: testo -->
+                <div class="avivxai-content">
+                    <div class="ai-badge-wrap" data-aos="fade-up">
+                        <div class="ai-badge">
+                            <span class="ai-pulse"></span>
+                            Intelligenza Artificiale
+                        </div>
+                    </div>
+                    <h2 class="avivxai-title" data-aos="fade-up" data-aos-delay="80">
+                        AVIVX <span class="ai-gradient">AI</span><br>
+                        Il tuo assistente intelligente
+                    </h2>
+                    <p class="avivxai-sub" data-aos="fade-up" data-aos-delay="150">Integrato direttamente nel gestionale, AVIVXAI analizza in silenzio i dati del tuo salone e ti suggerisce le azioni giuste al momento giusto. Nessuna configurazione complicata — lavora per te in autonomia, ogni giorno.</p>
+                    <div class="ai-features" data-aos="fade-up" data-aos-delay="220">
+                        <div class="ai-feat">
+                            <div class="ai-feat-icon">🎯</div>
+                            <div>
+                                <div class="ai-feat-name">Clienti Dormienti</div>
+                                <div class="ai-feat-desc">Individua automaticamente i clienti che non prenotano da troppo tempo e genera liste di ricontatto per riportarli in salone.</div>
+                            </div>
+                        </div>
+                        <div class="ai-feat">
+                            <div class="ai-feat-icon">📅</div>
+                            <div>
+                                <div class="ai-feat-name">Analisi Giorni & Orari di Punta</div>
+                                <div class="ai-feat-desc">Identifica i giorni più e meno frequentati e gli orari di punta, escludendo automaticamente i giorni di chiusura.</div>
+                            </div>
+                        </div>
+                        <div class="ai-feat">
+                            <div class="ai-feat-icon">🔄</div>
+                            <div>
+                                <div class="ai-feat-name">Retention Rate</div>
+                                <div class="ai-feat-desc">Calcola la percentuale di clienti che tornano dopo la prima visita: conosci la salute reale della tua fidelizzazione.</div>
+                            </div>
+                        </div>
+                        <div class="ai-feat">
+                            <div class="ai-feat-icon">💡</div>
+                            <div>
+                                <div class="ai-feat-name">Suggerimenti Intelligenti</div>
+                                <div class="ai-feat-desc">Consigli personalizzati basati sui dati reali del tuo salone per migliorare le performance settimana dopo settimana.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Colonna destra: mockup AI -->
+                <div class="avivxai-visual" data-aos="fade-right">
+                    <div class="ai-card">
+                        <div class="ai-card-header">
+                            <span class="ai-dot"></span>
+                            <span class="ai-card-title">AVIVXAI — Analisi del salone aggiornata</span>
+                        </div>
+                        <div class="ai-insights">
+                            <div class="ai-insight">
+                                <div class="ai-insight-icon">🎯</div>
+                                <div class="ai-insight-body">
+                                    <div class="ai-insight-title">8 clienti dormienti rilevati</div>
+                                    <div class="ai-insight-desc">Non prenotano da oltre 60 giorni. Valuta una campagna di ricontatto.</div>
+                                </div>
+                                <span class="ai-insight-action">Vedi lista →</span>
+                            </div>
+                            <div class="ai-insight">
+                                <div class="ai-insight-icon">📅</div>
+                                <div class="ai-insight-body">
+                                    <div class="ai-insight-title">Martedì è il giorno più libero</div>
+                                    <div class="ai-insight-desc">Solo il 42% della capacità occupata. Potrebbe essere il momento per una promo.</div>
+                                </div>
+                                <span class="ai-insight-action">Dettagli →</span>
+                            </div>
+                            <div class="ai-insight ai-insight-positive">
+                                <div class="ai-insight-icon">🔄</div>
+                                <div class="ai-insight-body">
+                                    <div class="ai-insight-title">Retention rate: 78% ↑</div>
+                                    <div class="ai-insight-desc">Ottimo! I clienti tornano più della media del settore (65%).</div>
+                                </div>
+                                <span class="ai-insight-action">Storico →</span>
+                            </div>
+                            <div class="ai-insight">
+                                <div class="ai-insight-icon">⏰</div>
+                                <div class="ai-insight-body">
+                                    <div class="ai-insight-title">Picco tra le 10:00 e le 12:00</div>
+                                    <div class="ai-insight-desc">Valuta un operatore aggiuntivo in queste fasce orarie per non perdere prenotazioni.</div>
+                                </div>
+                                <span class="ai-insight-action">Orari →</span>
+                            </div>
+                        </div>
+                        <div class="ai-footer">
+                            <span class="ai-updated">Aggiornato: 4 Maggio 2026, 09:45</span>
+                            <span class="ai-status"><span class="ai-status-dot"></span>AI attiva</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== APP CLIENTE ===== -->
+    <section class="client-app-section" id="app-cliente">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">App Cliente</div>
+                <h2 class="section-title">I tuoi clienti prenotano<br>da soli, 24 ore su 24</h2>
+                <p class="section-subtitle">Attivi l'account del cliente in un click. Da quel momento prenota in autonomia dal telefono — senza app store, senza telefonate, senza WhatsApp.</p>
+            </div>
+
+            <!-- Step 1 -->
+            <div class="ca-row" data-aos="fade-up">
+                <div class="ca-row-text">
+                    <div class="ca-row-num">01</div>
+                    <h3 class="ca-row-title">Il cliente sceglie il servizio</h3>
+                    <p class="ca-row-desc">Accede alla sua area riservata e sfoglia tutti i servizi del salone, con durata e prezzo. Tutto chiaro, tutto al suo posto.</p>
+                    <ul class="ca-row-bullets">
+                        <li><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-width="2.5"/></svg>Categorie di servizi organizzate</li>
+                        <li><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-width="2.5"/></svg>Durata e prezzo per ogni servizio</li>
+                        <li><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-width="2.5"/></svg>Funziona da qualsiasi smartphone</li>
+                    </ul>
+                </div>
+                <div class="ca-row-phone">
+                    <div class="ca-phone">
+                        <div class="ca-phone-notch"></div>
+                        <div class="ca-phone-screen">
+                            <div class="ca-phone-header">
+                                <div class="ca-phone-logo">S</div>
+                                <div>
+                                    <div class="ca-phone-salon">Salone Bella</div>
+                                    <div class="ca-phone-sub">Area Cliente</div>
+                                </div>
+                            </div>
+                            <div class="ca-phone-greeting">Ciao, <strong>Lucia</strong> 👋</div>
+                            <div class="ca-svc-section-title">Prenota un appuntamento</div>
+                            <div class="ca-accordion ca-accordion-open">
+                                <div class="ca-accordion-head">
+                                    <svg width="12" height="12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9" stroke-width="2.5"/></svg>
+                                    Capelli
+                                    <span class="ca-acc-count">4</span>
+                                </div>
+                                <div class="ca-svc-row">
+                                    <div class="ca-svc-info"><div class="ca-svc-name">Taglio + Piega</div><div class="ca-svc-meta">60 min · € 45,00</div></div>
+                                    <button class="ca-svc-btn">Prenota</button>
+                                </div>
+                                <div class="ca-svc-row ca-svc-row-active">
+                                    <div class="ca-svc-info"><div class="ca-svc-name">Colorazione</div><div class="ca-svc-meta">90 min · € 70,00</div></div>
+                                    <button class="ca-svc-btn ca-svc-btn-active">Prenota</button>
+                                </div>
+                                <div class="ca-svc-row">
+                                    <div class="ca-svc-info"><div class="ca-svc-name">Piega</div><div class="ca-svc-meta">30 min · € 25,00</div></div>
+                                    <button class="ca-svc-btn">Prenota</button>
+                                </div>
+                            </div>
+                            <div class="ca-accordion">
+                                <div class="ca-accordion-head ca-accordion-head-closed">
+                                    <svg width="12" height="12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6" stroke-width="2.5"/></svg>
+                                    Estetica
+                                    <span class="ca-acc-count">3</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ca-phone-home"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="ca-row ca-row-rev" data-aos="fade-up">
+                <div class="ca-row-text">
+                    <div class="ca-row-num">02</div>
+                    <h3 class="ca-row-title">Sceglie data e orario</h3>
+                    <p class="ca-row-desc">Il calendario mostra solo i giorni effettivamente disponibili. Il cliente sceglie il giorno, poi lo slot orario che preferisce.</p>
+                    <ul class="ca-row-bullets">
+                        <li><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-width="2.5"/></svg>Disponibilità in tempo reale</li>
+                        <li><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-width="2.5"/></svg>Nessuna doppia prenotazione possibile</li>
+                        <li><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-width="2.5"/></svg>Scelta dell'operatore preferito</li>
+                    </ul>
+                </div>
+                <div class="ca-row-phone">
+                    <div class="ca-phone">
+                        <div class="ca-phone-notch"></div>
+                        <div class="ca-phone-screen">
+                            <div class="ca-phone-header">
+                                <div class="ca-phone-logo">S</div>
+                                <div>
+                                    <div class="ca-phone-salon">Salone Bella</div>
+                                    <div class="ca-phone-sub">Scegli data</div>
+                                </div>
+                            </div>
+                            <div class="ca-sel-svc-chip">
+                                <svg width="11" height="11" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-width="2.5"/></svg>
+                                Colorazione · 90 min
+                            </div>
+                            <div class="ca-mini-cal">
+                                <div class="ca-cal-nav">
+                                    <svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6" stroke-width="2"/></svg>
+                                    <span>Maggio 2026</span>
+                                    <svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6" stroke-width="2"/></svg>
+                                </div>
+                                <div class="ca-cal-head"><span>L</span><span>M</span><span>M</span><span>G</span><span>V</span><span>S</span><span>D</span></div>
+                                <div class="ca-cal-grid">
+                                    <span></span><span></span><span></span><span class="ca-d">1</span><span class="ca-d ca-av">2</span><span class="ca-d">3</span><span class="ca-d">4</span>
+                                    <span class="ca-d ca-av">5</span><span class="ca-d ca-av">6</span><span class="ca-d">7</span><span class="ca-d ca-av">8</span><span class="ca-d ca-av">9</span><span class="ca-d">10</span><span class="ca-d">11</span>
+                                    <span class="ca-d ca-av">12</span><span class="ca-d ca-sel">13</span><span class="ca-d ca-av">14</span><span class="ca-d ca-av">15</span><span class="ca-d ca-av">16</span><span class="ca-d">17</span><span class="ca-d">18</span>
+                                </div>
+                            </div>
+                            <div class="ca-slots-lbl">Orari — Mer 13 Maggio</div>
+                            <div class="ca-slots">
+                                <span class="ca-slot">09:00</span><span class="ca-slot ca-slot-on">10:00</span><span class="ca-slot">11:30</span><span class="ca-slot">14:00</span><span class="ca-slot">15:30</span><span class="ca-slot">16:00</span>
+                            </div>
+                        </div>
+                        <div class="ca-phone-home"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="ca-row" data-aos="fade-up">
+                <div class="ca-row-text">
+                    <div class="ca-row-num ca-row-num-green">03</div>
+                    <h3 class="ca-row-title">Confermato, con promemoria</h3>
+                    <p class="ca-row-desc">L'appuntamento appare subito nell'agenda di AVIVX. Il cliente riceve la conferma e un promemoria automatico il giorno prima.</p>
+                    <ul class="ca-row-bullets">
+                        <li><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-width="2.5"/></svg>Conferma immediata nell'agenda</li>
+                        <li><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-width="2.5"/></svg>Promemoria WhatsApp automatico</li>
+                        <li><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke-width="2.5"/></svg>Zero telefonate, zero messaggi manuali</li>
+                    </ul>
+                </div>
+                <div class="ca-row-phone">
+                    <div class="ca-phone">
+                        <div class="ca-phone-notch"></div>
+                        <div class="ca-phone-screen ca-screen-success">
+                            <div class="ca-ok-icon">
+                                <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg>
+                            </div>
+                            <div class="ca-ok-title">Prenotazione<br>Confermata!</div>
+                            <div class="ca-ok-sub">Il tuo appuntamento è stato registrato.</div>
+                            <div class="ca-summary-card">
+                                <div class="ca-sum-row">
+                                    <svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke-width="2"/><polyline points="12 6 12 12 16 14" stroke-width="2"/></svg>
+                                    <span class="ca-sum-lbl">Servizio</span><span class="ca-sum-val">Colorazione</span>
+                                </div>
+                                <div class="ca-sum-row">
+                                    <svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" stroke-width="2"/><path d="M8 2v4M16 2v4M3 10h18" stroke-width="2"/></svg>
+                                    <span class="ca-sum-lbl">Data</span><span class="ca-sum-val">Mer 13 Maggio</span>
+                                </div>
+                                <div class="ca-sum-row">
+                                    <svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke-width="2"/><polyline points="12 6 12 12 16 14" stroke-width="2"/></svg>
+                                    <span class="ca-sum-lbl">Orario</span><span class="ca-sum-val">10:00 – 11:30</span>
+                                </div>
+                                <div class="ca-sum-row">
+                                    <svg width="13" height="13" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke-width="2"/><circle cx="12" cy="7" r="4" stroke-width="2"/></svg>
+                                    <span class="ca-sum-lbl">Con</span><span class="ca-sum-val">Giulia R.</span>
+                                </div>
+                            </div>
+                            <div class="ca-wa-note">
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zm-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884z"/></svg>
+                                Promemoria WhatsApp 24h prima
+                            </div>
+                        </div>
+                        <div class="ca-phone-home"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ca-cta" data-aos="fade-up">
+                <p>Incluso in tutti i piani. Nessuna configurazione aggiuntiva richiesta.</p>
+                <a href="#contatto" class="btn btn-primary btn-lg">Inizia la prova gratuita</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section class="pricing" id="prezzi">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">Prezzi</div>
+                <h2 class="section-title">Scegli il piano giusto<br>per il tuo salone</h2>
+                <p class="section-subtitle">Tutti i piani includono 30 giorni di prova gratuita. Nessun vincolo contrattuale — puoi disdire quando vuoi.</p>
+            </div>
+            <div class="pricing-grid">
+
+                <div class="pricing-card" data-aos="fade-up">
+                    <div class="plan-name">Base</div>
+                    <div class="plan-price">
+                        <span class="price-num">€ 29</span>
+                        <span class="price-per">/mese</span>
+                    </div>
+                    <p class="plan-desc">Per saloni con 1-2 operatori che vogliono iniziare a digitalizzarsi.</p>
+                    <ul class="plan-feats">
+                        <li class="pf-yes">✓ Agenda appuntamenti</li>
+                        <li class="pf-yes">✓ Gestione clienti (fino a 500)</li>
+                        <li class="pf-yes">✓ Fatturazione base</li>
+                        <li class="pf-yes">✓ App mobile (PWA)</li>
+                        <li class="pf-yes">✓ Backup automatico</li>
+                        <li class="pf-no">✗ Multi-operatore avanzato</li>
+                        <li class="pf-no">✗ Gift card digitali</li>
+                        <li class="pf-no">✗ Statistiche avanzate</li>
+                    </ul>
+                    <a href="#contatto" class="btn btn-outline btn-full">Inizia gratis</a>
+                </div>
+
+                <div class="pricing-card pricing-featured" data-aos="fade-up">
+                    <div class="plan-popular">Più scelto</div>
+                    <div class="plan-name">Pro</div>
+                    <div class="plan-price">
+                        <span class="price-num">€ 59</span>
+                        <span class="price-per">/mese</span>
+                    </div>
+                    <p class="plan-desc">Per saloni in crescita che vogliono gestire tutto in modo professionale.</p>
+                    <ul class="plan-feats">
+                        <li class="pf-yes">✓ Tutto del piano Base</li>
+                        <li class="pf-yes">✓ Clienti illimitati</li>
+                        <li class="pf-yes">✓ Multi-operatore (fino a 5)</li>
+                        <li class="pf-yes">✓ Gift card digitali</li>
+                        <li class="pf-yes">✓ Pacchetti servizi prepagati</li>
+                        <li class="pf-yes">✓ Magazzino & fornitori</li>
+                        <li class="pf-yes">✓ Statistiche avanzate</li>
+                        <li class="pf-yes">✓ Notifiche push clienti</li>
+                    </ul>
+                    <a href="#contatto" class="btn btn-primary btn-full">Inizia gratis</a>
+                </div>
+
+                <div class="pricing-card" data-aos="fade-up">
+                    <div class="plan-name">Elite</div>
+                    <div class="plan-price">
+                        <span class="price-num">€ 99</span>
+                        <span class="price-per">/mese</span>
+                    </div>
+                    <p class="plan-desc">Per grandi saloni e catene che richiedono potenza e supporto dedicato.</p>
+                    <ul class="plan-feats">
+                        <li class="pf-yes">✓ Tutto del piano Pro</li>
+                        <li class="pf-yes">✓ Operatori illimitati</li>
+                        <li class="pf-yes">✓ Multi-sede</li>
+                        <li class="pf-yes">✓ API & integrazioni</li>
+                        <li class="pf-yes">✓ Report personalizzati</li>
+                        <li class="pf-yes">✓ Supporto prioritario h24</li>
+                        <li class="pf-yes">✓ Onboarding dedicato</li>
+                        <li class="pf-yes">✓ SLA garantito</li>
+                    </ul>
+                    <a href="#contatto" class="btn btn-outline btn-full">Contattaci</a>
+                </div>
+
+            </div>
+            <p class="pricing-note" data-aos="fade-up">
+                Hai più sedi o esigenze particolari? <a href="#contatto">Scrivici</a> per un preventivo personalizzato.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials" id="testimonianze">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">Testimonianze</div>
+                <h2 class="section-title">Cosa dicono i nostri clienti</h2>
+                <p class="section-subtitle">Oltre 500 saloni in tutta Italia si affidano ad AVIVX ogni giorno.</p>
+            </div>
+            <div class="testi-grid">
+
+                <div class="testi-card" data-aos="fade-up">
+                    <div class="testi-stars">★★★★★</div>
+                    <p>"AVIVX ha trasformato completamente la gestione del mio salone. Prima usavo carta e penna, ora ho tutto sotto controllo con il telefono. I clienti adorano i promemoria automatici!"</p>
+                    <div class="testi-author">
+                        <div class="testi-av" style="background:#263589">MR</div>
+                        <div><div class="testi-name">Marco Ricci</div><div class="testi-role">Parrucchiere — Milano</div></div>
+                    </div>
+                </div>
+
+                <div class="testi-card testi-featured" data-aos="fade-up">
+                    <div class="testi-stars">★★★★★</div>
+                    <p>"Le gift card digitali ci hanno aiutato tantissimo, soprattutto sotto Natale. In 3 mesi abbiamo aumentato il fatturato del 30%. Il sistema è intuitivo e il supporto è sempre disponibile."</p>
+                    <div class="testi-author">
+                        <div class="testi-av" style="background:#1C286E">FL</div>
+                        <div><div class="testi-name">Francesca Lombardi</div><div class="testi-role">Centro estetico — Roma</div></div>
+                    </div>
+                </div>
+
+                <div class="testi-card" data-aos="fade-up">
+                    <div class="testi-stars">★★★★★</div>
+                    <p>"Finalmente un gestionale pensato per chi lavora nel beauty, non un software generico riadattato. L'agenda multi-operatore è perfetta per il mio salone con 4 dipendenti."</p>
+                    <div class="testi-author">
+                        <div class="testi-av" style="background:#059669">SV</div>
+                        <div><div class="testi-name">Simona Valenti</div><div class="testi-role">Salone di bellezza — Torino</div></div>
+                    </div>
+                </div>
+
+                <div class="testi-card" data-aos="fade-up">
+                    <div class="testi-stars">★★★★★</div>
+                    <p>"Il backup automatico mi dà una tranquillità enorme. Ho già cambiato due volte computer senza perdere un dato. Assistenza super rapida e in italiano!"</p>
+                    <div class="testi-author">
+                        <div class="testi-av" style="background:#D97706">AM</div>
+                        <div><div class="testi-name">Antonio Martino</div><div class="testi-role">Barbiere — Napoli</div></div>
+                    </div>
+                </div>
+
+                <div class="testi-card" data-aos="fade-up">
+                    <div class="testi-stars">★★★★★</div>
+                    <p>"Usiamo AVIVX da 2 anni. Il modulo magazzino ci ha aiutato a ridurre gli sprechi e a sapere sempre cosa ordinare. Consiglio a tutti i colleghi del settore."</p>
+                    <div class="testi-author">
+                        <div class="testi-av" style="background:#0284C7">EP</div>
+                        <div><div class="testi-name">Elena Pastorelli</div><div class="testi-role">Centro estetico — Bologna</div></div>
+                    </div>
+                </div>
+
+                <div class="testi-card" data-aos="fade-up">
+                    <div class="testi-stars">★★★★★</div>
+                    <p>"Ho 3 sedi e AVIVX le gestisce tutte perfettamente. La dashboard mi mostra tutto in tempo reale. Non potrei lavorare senza."</p>
+                    <div class="testi-author">
+                        <div class="testi-av" style="background:#7C3AED">LC</div>
+                        <div><div class="testi-name">Luigi Carbone</div><div class="testi-role">Catena saloni — Bari</div></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+        <div class="container faq-container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">FAQ</div>
+                <h2 class="section-title">Domande frequenti</h2>
+                <p class="section-subtitle">Non trovi risposta? <a href="#contatto">Scrivici</a> e ti risponderemo entro poche ore.</p>
+            </div>
+            <div class="faq-list">
+
+                <div class="faq-item" data-aos="fade-up">
+                    <button class="faq-q">
+                        Devo installare qualcosa sul computer?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>No. AVIVX funziona direttamente dal browser — Chrome, Safari, Firefox. Non c'è nulla da installare. Puoi però aggiungerlo alla schermata home del tuo smartphone come una vera app (PWA) in un solo clic.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up">
+                    <button class="faq-q">
+                        I miei dati sono al sicuro?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>Assolutamente sì. I dati sono salvati su server sicuri con backup automatico giornaliero. Utilizziamo connessioni crittografate HTTPS e rispettiamo le normative GDPR. I tuoi dati sono tuoi e solo tuoi.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up">
+                    <button class="faq-q">
+                        Funziona su smartphone e tablet?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>Sì, AVIVX è ottimizzato per tutti i dispositivi: iPhone, Android, iPad e qualsiasi tablet. L'interfaccia si adatta automaticamente allo schermo e puoi usarlo come una vera app installata.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up">
+                    <button class="faq-q">
+                        Posso gestire più operatori con agende separate?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>Sì. Il piano Pro supporta fino a 5 operatori con agende separate e il piano Elite supporta operatori illimitati. Ogni operatore può avere il suo accesso personale con permessi personalizzabili.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up">
+                    <button class="faq-q">
+                        C'è un periodo di prova gratuito?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>Sì, 30 giorni completamente gratuiti senza carta di credito. Hai accesso a tutte le funzionalità del piano Pro durante la prova. Nessun addebito automatico alla scadenza.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up">
+                    <button class="faq-q">
+                        Posso importare i dati dal mio vecchio gestionale?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>Sì. Il nostro team ti aiuta a importare clienti, servizi e storico appuntamenti dal tuo vecchio software. Il servizio di migrazione è incluso nei piani Pro ed Elite.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up">
+                    <button class="faq-q">
+                        Come funziona l'assistenza?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>L'assistenza è disponibile via chat, email e telefono in italiano. I piani Base e Pro hanno supporto nelle ore lavorative (9-18). Il piano Elite include supporto prioritario h24.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item" data-aos="fade-up">
+                    <button class="faq-q">
+                        Posso disdire quando voglio?
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                    <div class="faq-a">
+                        <p>Assolutamente sì. Nessun vincolo contrattuale, nessuna penale. Puoi cancellare l'abbonamento in qualsiasi momento dalla tua area personale. Riceverai i tuoi dati esportabili.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contatto">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="section-badge">Inizia ora</div>
+                    <h2 class="contact-title">Pronto a trasformare<br>il tuo salone?</h2>
+                    <p class="contact-sub">Compila il modulo e ti contatteremo entro 24 ore per fissare la tua <strong>demo personalizzata e gratuita</strong> — ti mostreremo il gestionale in azione sul tuo tipo di attività.</p>
+                    <div class="contact-benefits">
+                        <div class="cb-item"><span class="cb-check">✓</span>Demo gratuita senza impegno</div>
+                        <div class="cb-item"><span class="cb-check">✓</span>Ti richiamiamo noi entro 24 ore</div>
+                        <div class="cb-item"><span class="cb-check">✓</span>Setup guidato dal nostro team</div>
+                        <div class="cb-item"><span class="cb-check">✓</span>Assistenza in italiano sempre disponibile</div>
+                    </div>
+                </div>
+                <div class="contact-form-box">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-row-2">
+                            <div class="form-group">
+                                <label for="nome">Nome *</label>
+                                <input type="text" id="nome" name="nome" placeholder="Il tuo nome" required autocomplete="given-name">
+                            </div>
+                            <div class="form-group">
+                                <label for="cognome">Cognome *</label>
+                                <input type="text" id="cognome" name="cognome" placeholder="Il tuo cognome" required autocomplete="family-name">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" placeholder="tua@email.it" required autocomplete="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="telefono">Telefono</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="+39 333 123 4567" autocomplete="tel">
+                        </div>
+                        <div class="form-group">
+                            <label for="tipo_attivita">Tipo di attività *</label>
+                            <select id="tipo_attivita" name="tipo_attivita" required>
+                                <option value="">Seleziona il tipo di attività...</option>
+                                <option value="parrucchiere">Salone di parrucchieri</option>
+                                <option value="estetica">Centro estetico</option>
+                                <option value="bellezza">Salone di bellezza</option>
+                                <option value="barbiere">Barbiere</option>
+                                <option value="spa">SPA / Centro benessere</option>
+                                <option value="altro">Altro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="operatori">Numero di operatori</label>
+                            <select id="operatori" name="operatori">
+                                <option value="">Seleziona...</option>
+                                <option value="1">Solo io</option>
+                                <option value="2-3">2-3 operatori</option>
+                                <option value="4-6">4-6 operatori</option>
+                                <option value="7+">7 o più</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="messaggio">Messaggio (opzionale)</label>
+                            <textarea id="messaggio" name="messaggio" rows="3" placeholder="Raccontaci qualcosa del tuo salone o delle tue esigenze..."></textarea>
+                        </div>
+                        <div class="form-privacy">
+                            <label class="checkbox-wrap">
+                                <input type="checkbox" name="privacy" id="privacy" required>
+                                <span class="checkbox-custom"></span>
+                                <span>Accetto la <a href="#" rel="noopener">Privacy Policy</a> e il trattamento dei miei dati personali *</span>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full btn-lg" id="submitBtn">
+                            Richiedi la demo gratuita
+                            <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12M10 4l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </button>
+                        <div class="form-success" id="formSuccess">
+                            <div class="success-icon">✓</div>
+                            <div>
+                                <strong>Richiesta ricevuta!</strong><br>
+                                Ti contatteremo entro 24 ore per fissare la tua demo gratuita personalizzata.
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <span class="logo-mark">✦</span>
+                        <span class="logo-name">AVIVX</span>
+                    </a>
+                    <p class="footer-tagline">Il gestionale professionale per saloni di parrucchieri, centri estetici e saloni di bellezza. Made with ❤️ in Italy.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+                        </a>
+                        <a href="#" aria-label="Facebook" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="1.8"/><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.8"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.8"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Prodotto</h4>
+                    <ul>
+                        <li><a href="#funzionalita">Funzionalità</a></li>
+                        <li><a href="#prezzi">Prezzi</a></li>
+                        <li><a href="#preview">Anteprima</a></li>
+                        <li><a href="#contatto">Demo gratuita</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Supporto</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contatto">Contattaci</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Azienda</h4>
+                    <ul>
+                        <li><a href="chi-siamo.html">Chi siamo</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="termini-servizio.html">Termini di servizio</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 AVIVX. Tutti i diritti riservati.</span>
+                <span>P.IVA: IT00000000000 — Made in Italy</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTop" aria-label="Torna su">
+        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        AOS.init({ duration: 600, easing: 'ease-out-quart', once: true, offset: 60 });
+    </script>
+</body>
+</html>

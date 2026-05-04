@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi siamo — AVIVX</title>
+    <meta name="description" content="La storia di AVIVX: un gestionale nato dall'esperienza diretta nel settore beauty, sviluppato con passione da un informatico innamorato del made in Italy.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <style>
+        /* ── PAGE HERO ── */
+        .page-hero {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 60%, var(--primary-light) 100%);
+            padding: 120px 0 80px;
+            text-align: center;
+            color: var(--white);
+        }
+        .page-hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            color: var(--white);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+        }
+        .page-hero h1 {
+            font-size: clamp(32px, 5vw, 52px);
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+        .page-hero p {
+            font-size: 18px;
+            opacity: 0.85;
+            max-width: 620px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* ── CONTENT ── */
+        .about-content {
+            padding: 80px 0 100px;
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+            margin-bottom: 80px;
+        }
+        .about-grid.reverse { direction: rtl; }
+        .about-grid.reverse > * { direction: ltr; }
+
+        .about-visual {
+            background: var(--primary-50);
+            border-radius: var(--radius-lg);
+            padding: 48px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .about-visual::before {
+            content: '';
+            position: absolute;
+            top: -30px; right: -30px;
+            width: 120px; height: 120px;
+            background: var(--primary);
+            opacity: 0.08;
+            border-radius: 50%;
+        }
+        .av-emoji { font-size: 72px; margin-bottom: 12px; display: block; }
+        .av-name {
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 4px;
+        }
+        .av-role {
+            font-size: 14px;
+            color: var(--gray-500);
+            font-weight: 500;
+        }
+        .av-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--white);
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 20px;
+            margin-top: 16px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .about-text h2 {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--gray-900);
+            line-height: 1.25;
+            margin-bottom: 20px;
+        }
+        .about-text p {
+            font-size: 16px;
+            color: var(--gray-600);
+            line-height: 1.8;
+            margin-bottom: 16px;
+        }
+        .about-text p:last-child { margin-bottom: 0; }
+
+        /* ── VALORI ── */
+        .values-section {
+            background: var(--gray-50);
+            padding: 80px 0;
+        }
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            margin-top: 48px;
+        }
+        .value-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 32px 28px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--gray-100);
+        }
+        .value-icon {
+            width: 48px; height: 48px;
+            background: var(--primary-50);
+            border-radius: var(--radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 16px;
+        }
+        .value-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin-bottom: 10px;
+        }
+        .value-card p {
+            font-size: 14.5px;
+            color: var(--gray-500);
+            line-height: 1.7;
+        }
+
+        /* ── NUMERI ── */
+        .numbers-section {
+            padding: 80px 0;
+            text-align: center;
+        }
+        .numbers-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 32px;
+            margin-top: 48px;
+        }
+        .num-item { padding: 24px; }
+        .num-val {
+            font-size: 44px;
+            font-weight: 900;
+            color: var(--primary);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+        .num-lbl {
+            font-size: 14px;
+            color: var(--gray-500);
+            font-weight: 500;
+        }
+
+        /* ── CTA ── */
+        .about-cta {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            padding: 80px 0;
+            text-align: center;
+            color: var(--white);
+        }
+        .about-cta h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+        .about-cta p {
+            font-size: 17px;
+            opacity: 0.85;
+            max-width: 520px;
+            margin: 0 auto 36px;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; gap: 40px; }
+            .about-grid.reverse { direction: ltr; }
+            .values-grid { grid-template-columns: 1fr; }
+            .numbers-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 480px) {
+            .numbers-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-mark">✦</span>
+                <span class="logo-name">AVIVX</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html#funzionalita" class="nav-link">Funzionalità</a>
+                <a href="index.html#avivxai" class="nav-link">AVIVX AI</a>
+                <a href="index.html#prezzi" class="nav-link">Prezzi</a>
+                <a href="index.html#testimonianze" class="nav-link">Recensioni</a>
+                <a href="blog.html" class="nav-link">Blog</a>
+                <a href="index.html#faq" class="nav-link">FAQ</a>
+                <a href="index.html#contatto" class="nav-cta">Richiedi una Demo</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Apri menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="page-hero">
+        <div class="container">
+            <div class="page-hero-badge">Chi siamo</div>
+            <h1>Costruiamo strumenti<br>per chi crea bellezza</h1>
+            <p>AVIVX nasce dalla passione per la tecnologia e dal rispetto per il lavoro artigianale nei saloni italiani. Una storia semplice, fatta di codice, caffè e tanta cura.</p>
+        </div>
+    </header>
+
+    <!-- STORIA -->
+    <section class="about-content">
+        <div class="container">
+
+            <div class="about-grid">
+                <div class="about-visual" data-aos="fade-right">
+                    <span class="av-emoji">👨‍💻</span>
+                    <div class="av-name">Fabrin Niccolò</div>
+                    <div class="av-role">Sviluppatore software & Founder</div>
+                    <div class="av-badge">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        Laurea in Informatica L31 — UniUD
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <h2>Dalla passione per il codice a un software usato da centinaia di saloni</h2>
+                    <p>AVIVX è un progetto creato da <strong>Fabrin Niccolò</strong>, sviluppatore software laureato in <strong>Informatica (L31)</strong> all'<strong>Università degli Studi di Udine</strong> con voto <strong>107/110</strong>.</p>
+                    <p>Niccolò si occupa di sviluppo software a tutto tondo — dalla progettazione di architetture backend alla realizzazione di interfacce web moderne. AVIVX è uno dei progetti nati dalla sua esperienza nel mondo digitale, con l'obiettivo preciso di portare strumenti professionali anche in settori tradizionalmente poco digitalizzati.</p>
+                    <p>L'idea è nata osservando da vicino le difficoltà quotidiane dei titolari di salone: agende cartacee, fogli Excel per la contabilità, WhatsApp per i promemoria. Un ecosistema frammentato che rubava tempo prezioso al lavoro vero.</p>
+                </div>
+            </div>
+
+            <div class="about-grid reverse">
+                <div class="about-visual" data-aos="fade-left">
+                    <span class="av-emoji">💡</span>
+                    <div class="av-name">L'Idea</div>
+                    <div class="av-role">Nata dall'osservazione del settore</div>
+                    <div class="av-badge">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        Made in Italy 🇮🇹
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-right">
+                    <h2>Un gestionale italiano, costruito con cura artigianale</h2>
+                    <p>AVIVX è sviluppato interamente in Italia, con un'attenzione maniacale all'esperienza utente. Ogni funzionalità è stata progettata ascoltando i titolari di salone, raccogliendo feedback reali e iterando continuamente.</p>
+                    <p>Non siamo una grande azienda con decine di commerciali. Siamo un progetto che mette al centro la qualità del prodotto e la soddisfazione di chi lo usa ogni giorno. Ogni salone che adotta AVIVX è per noi una responsabilità, non solo un cliente.</p>
+                    <p>L'obiettivo è uno solo: permettere a parrucchieri, estetiste e titolari di salone di concentrarsi sul proprio lavoro, sapendo che la parte gestionale è in mani affidabili.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- VALORI -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">I nostri valori</div>
+                <h2 class="section-title">Cosa ci guida ogni giorno</h2>
+                <p class="section-subtitle">Tre principi fondamentali che orientano ogni scelta di prodotto e ogni interazione con i nostri clienti.</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card" data-aos="fade-up">
+                    <div class="value-icon">🎯</div>
+                    <h3>Semplicità prima di tutto</h3>
+                    <p>Un software potente deve essere anche semplice. Progettiamo ogni funzionalità per essere usabile al primo tentativo, anche da chi non è esperto di tecnologia.</p>
+                </div>
+                <div class="value-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="value-icon">🤝</div>
+                    <h3>Vicinanza al cliente</h3>
+                    <p>Ascoltiamo attivamente i feedback dei titolari di salone. Ogni aggiornamento nasce da esigenze reali, non da decisioni prese a tavolino.</p>
+                </div>
+                <div class="value-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="value-icon">🔒</div>
+                    <h3>Affidabilità e sicurezza</h3>
+                    <p>I dati del tuo salone sono preziosi. Backup automatici quotidiani, server italiani e aggiornamenti di sicurezza costanti per darti tranquillità totale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUMERI -->
+    <section class="numbers-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-badge">AVIVX in numeri</div>
+                <h2 class="section-title">Una crescita costruita sulla fiducia</h2>
+            </div>
+            <div class="numbers-grid">
+                <div class="num-item" data-aos="fade-up">
+                    <div class="num-val">500+</div>
+                    <div class="num-lbl">Saloni che usano AVIVX</div>
+                </div>
+                <div class="num-item" data-aos="fade-up" data-aos-delay="80">
+                    <div class="num-val">2M+</div>
+                    <div class="num-lbl">Appuntamenti gestiti</div>
+                </div>
+                <div class="num-item" data-aos="fade-up" data-aos-delay="160">
+                    <div class="num-val">98%</div>
+                    <div class="num-lbl">Clienti soddisfatti</div>
+                </div>
+                <div class="num-item" data-aos="fade-up" data-aos-delay="240">
+                    <div class="num-val">24/7</div>
+                    <div class="num-lbl">Disponibilità del servizio</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="about-cta">
+        <div class="container">
+            <h2 data-aos="fade-up">Vuoi provare AVIVX nel tuo salone?</h2>
+            <p data-aos="fade-up" data-aos-delay="80">Richiedi una demo gratuita e scopri come AVIVX può semplificare la gestione del tuo salone fin dal primo giorno.</p>
+            <a href="index.html#contatto" class="btn btn-hero btn-lg" data-aos="fade-up" data-aos-delay="160">Richiedi una Demo Gratuita</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-mark">✦</span>
+                        <span class="logo-name">AVIVX</span>
+                    </a>
+                    <p class="footer-tagline">Il gestionale professionale per saloni di parrucchieri, centri estetici e saloni di bellezza. Made with ❤️ in Italy.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+                        </a>
+                        <a href="#" aria-label="Facebook" rel="noopener">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Prodotto</h4>
+                    <ul>
+                        <li><a href="index.html#funzionalita">Funzionalità</a></li>
+                        <li><a href="index.html#prezzi">Prezzi</a></li>
+                        <li><a href="index.html#contatto">Demo gratuita</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Supporto</h4>
+                    <ul>
+                        <li><a href="index.html#faq">FAQ</a></li>
+                        <li><a href="index.html#contatto">Contattaci</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Azienda</h4>
+                    <ul>
+                        <li><a href="chi-siamo.html" style="color:var(--primary);">Chi siamo</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="termini-servizio.html">Termini di servizio</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 AVIVX. Tutti i diritti riservati.</span>
+                <span>P.IVA: IT00000000000 — Made in Italy</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>AOS.init({ duration: 600, easing: 'ease-out-quart', once: true, offset: 60 });</script>
+</body>
+</html>
