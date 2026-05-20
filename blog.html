@@ -108,6 +108,13 @@
             aspect-ratio: 16/9;
             overflow: hidden;
         }
+        .blog-card-img img,
+        .blog-featured-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
         .blog-card-thumb {
             width: 100%;
             height: 100%;
@@ -399,8 +406,71 @@
                 </div>
             </a>
 
-            <!-- GRIGLIA ARTICOLI -->
+            <!-- NUOVI ARTICOLI -->
             <div class="blog-grid" id="blogGrid">
+
+                <a href="articoli/come-scegliere-gestionale-salone.html" class="blog-card reveal" data-category="gestione">
+                    <div class="blog-card-img">
+                        <img src="https://images.unsplash.com/photo-1516637090014-cb1ab78511f5?auto=format&fit=crop&w=1200&q=80" alt="Salone moderno con team e computer" />
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-card-meta">
+                            <span class="blog-tag tag-gestione">Gestione Salone</span>
+                            <span class="blog-date">22 Maggio 2026</span>
+                        </div>
+                        <h3 class="blog-card-title">Come scegliere il gestionale giusto per il tuo salone</h3>
+                        <p class="blog-card-excerpt">I criteri pratici per valutare un gestionale: agenda, clienti, fatture, promemoria e supporto. Scegli lo strumento giusto senza errori.</p>
+                        <div class="blog-card-footer">
+                            <div class="blog-author">
+                                <div class="author-av" style="background:#263589">NF</div>
+                                <span class="author-name">Team AVIVX</span>
+                            </div>
+                            <span class="blog-read-time">⏱ 6 min</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="articoli/ridurre-no-show.html" class="blog-card reveal" data-category="marketing">
+                    <div class="blog-card-img">
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80" alt="Cliente in salone che riceve promemoria" />
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-card-meta">
+                            <span class="blog-tag tag-marketing">Marketing & Clienti</span>
+                            <span class="blog-date">18 Maggio 2026</span>
+                        </div>
+                        <h3 class="blog-card-title">Ridurre i no-show nel tuo salone: strategie che funzionano</h3>
+                        <p class="blog-card-excerpt">Promemoria automatici, conferme e organizzazione smart: riduci le assenze e aumenta il fatturato con un sistema intelligente.</p>
+                        <div class="blog-card-footer">
+                            <div class="blog-author">
+                                <div class="author-av" style="background:#059669">NF</div>
+                                <span class="author-name">Team AVIVX</span>
+                            </div>
+                            <span class="blog-read-time">⏱ 5 min</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="articoli/offerte-personalizzate-fidelizza-clienti.html" class="blog-card reveal" data-category="marketing">
+                    <div class="blog-card-img">
+                        <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1200&q=80" alt="Gift card digitali e offerte personalizzate" />
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-card-meta">
+                            <span class="blog-tag tag-marketing">Marketing & Clienti</span>
+                            <span class="blog-date">12 Maggio 2026</span>
+                        </div>
+                        <h3 class="blog-card-title">Offerte personalizzate per fidelizzare i clienti del salone</h3>
+                        <p class="blog-card-excerpt">Scopri come costruire promozioni su misura e trasformare una prima visita in una relazione di lungo termine.</p>
+                        <div class="blog-card-footer">
+                            <div class="blog-author">
+                                <div class="author-av" style="background:#EC4899">NF</div>
+                                <span class="author-name">Team AVIVX</span>
+                            </div>
+                            <span class="blog-read-time">⏱ 5 min</span>
+                        </div>
+                    </div>
+                </a>
 
                 <a href="articoli/gestire-agenda-salone.html" class="blog-card reveal" data-category="gestione">
                     <div class="blog-card-img">
@@ -606,14 +676,6 @@
                         <span class="logo-name">AVIVX</span>
                     </a>
                     <p class="footer-tagline">Il gestionale professionale per saloni di parrucchieri, centri estetici e saloni di bellezza. Made with ❤️ in Italy.</p>
-                    <div class="footer-social">
-                        <a href="#" aria-label="Instagram" rel="noopener">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
-                        </a>
-                        <a href="#" aria-label="Facebook" rel="noopener">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                        </a>
-                    </div>
                 </div>
                 <div class="footer-col">
                     <h4>Prodotto</h4>
@@ -643,7 +705,6 @@
             </div>
             <div class="footer-bottom">
                 <span>© 2026 AVIVX. Tutti i diritti riservati.</span>
-                <span>P.IVA: IT00000000000 — Made in Italy</span>
             </div>
         </div>
     </footer>

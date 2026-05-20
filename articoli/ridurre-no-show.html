@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ridurre i no-show nel tuo salone: strategie che funzionano — Blog AVIVX</title>
+    <meta name="description" content="Scopri come ridurre le assenze ai tuoi appuntamenti con promemoria automatici, conferme e un processo di prenotazione più efficiente.">
+    <meta property="og:title" content="Ridurre i no-show nel tuo salone: strategie che funzionano">
+    <meta property="og:description" content="Scopri come ridurre le assenze ai tuoi appuntamenti con promemoria automatici, conferme e un processo di prenotazione più efficiente.">
+    <meta property="og:type" content="article">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300;0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;0,14..32,900;1,14..32,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <style>
+        .article-hero { background: linear-gradient(135deg, #081F2A 0%, #1D4D5D 100%); padding: calc(var(--nav-h) + 48px) 0 64px; color: var(--white); }
+        .article-breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 24px; flex-wrap: wrap; }
+        .article-breadcrumb a { color: rgba(255,255,255,0.65); text-decoration: none; }
+        .article-breadcrumb a:hover { color: var(--white); }
+        .article-category { display: inline-flex; align-items: center; gap: 6px; background: rgba(16,185,129,0.15); border: 1px solid rgba(16,185,129,0.3); color: #34D399; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 5px 14px; border-radius: 999px; margin-bottom: 20px; }
+        .article-title { font-size: clamp(28px, 5vw, 48px); font-weight: 900; line-height: 1.15; max-width: 760px; margin-bottom: 20px; }
+        .article-meta-row { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; color: rgba(255,255,255,0.75); font-size: 13px; }
+        .article-cover { width: 100%; max-height: 460px; object-fit: cover; border-radius: 24px; margin-top: 32px; }
+        .article-layout { display: grid; grid-template-columns: 1fr 320px; gap: 48px; align-items: start; padding: 64px 0 96px; }
+        .article-content { font-size: 17px; line-height: 1.85; color: var(--gray-700); }
+        .article-content h2 { font-size: 26px; font-weight: 800; color: var(--gray-900); margin: 48px 0 16px; padding-top: 16px; }
+        .article-content h3 { font-size: 20px; font-weight: 700; color: var(--gray-800); margin: 36px 0 12px; }
+        .article-content p { margin-bottom: 20px; }
+        .article-content ul, .article-content ol { margin: 0 0 20px 24px; }
+        .article-content li { margin-bottom: 10px; }
+        .info-box { background: var(--primary-50); border: 1px solid rgba(38,53,137,0.15); border-radius: var(--radius-lg); padding: 20px 24px; margin: 28px 0; }
+        .info-box-title { font-size: 14px; font-weight: 700; color: var(--primary-dark); margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+        .sidebar-card { background: var(--white); border: 1px solid var(--gray-200); border-radius: var(--radius-xl); padding: 24px; margin-bottom: 20px; }
+        .sidebar-card h4 { font-size: 14px; font-weight: 700; color: var(--gray-900); margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--gray-100); }
+        .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+        .toc-list a { font-size: 13px; color: var(--gray-500); text-decoration: none; display: flex; align-items: flex-start; gap: 8px; transition: color 0.2s; }
+        .toc-list a:hover { color: var(--primary); }
+        .toc-num { font-size: 11px; font-weight: 700; color: var(--primary); background: var(--primary-50); min-width: 20px; height: 20px; border-radius: 4px; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+        .sidebar-cta { background: linear-gradient(135deg, var(--primary-dark), var(--primary)); border-radius: var(--radius-xl); padding: 28px 24px; color: var(--white); text-align: center; }
+        .sidebar-cta h4 { font-size: 18px; font-weight: 800; margin-bottom: 10px; color: var(--white); }
+        .sidebar-cta p { font-size: 13px; color: rgba(255,255,255,0.7); margin-bottom: 20px; line-height: 1.6; }
+        .sidebar-cta a { display: block; background: var(--accent); color: var(--white); font-size: 14px; font-weight: 700; padding: 12px; border-radius: var(--radius); text-decoration: none; text-align: center; }
+        .sidebar-cta a:hover { background: var(--accent-dark); }
+        .related-list { display: flex; flex-direction: column; gap: 12px; }
+        .related-item { display: flex; gap: 12px; align-items: flex-start; text-decoration: none; }
+        .related-item div { display: flex; flex-direction: column; gap: 4px; }
+        .related-item span { font-size: 12px; color: var(--gray-500); }
+        .related-item h4 { margin: 0; font-size: 15px; color: var(--gray-900); }
+        @media (max-width: 980px) { .article-layout { grid-template-columns: 1fr; } .article-sidebar { position: static; top: auto; } }
+        @media (max-width: 640px) { .article-hero { padding-bottom: 48px; } }
+    </style>
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-mark">✦</span>
+                <span class="logo-name">AVIVX</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="../index.html#funzionalita" class="nav-link">Funzionalità</a>
+                <a href="../index.html#avivxai" class="nav-link">AVIVX AI</a>
+                <a href="../index.html#prezzi" class="nav-link">Prezzi</a>
+                <a href="../blog.html" class="nav-link">Blog</a>
+                <a href="../index.html#faq" class="nav-link">FAQ</a>
+                <a href="../index.html#contatto" class="nav-cta">Richiedi una Demo</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Apri menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="article-hero">
+        <div class="container">
+            <div class="article-breadcrumb">
+                <a href="../blog.html">Blog</a>
+                <span>•</span>
+                <span>Marketing & Clienti</span>
+            </div>
+            <div class="article-category">Marketing & Clienti</div>
+            <h1 class="article-title">Ridurre i no-show nel tuo salone: strategie che funzionano</h1>
+            <div class="article-meta-row">
+                <div class="article-author-row">
+                    <div class="author-av-lg">NF</div>
+                    <div>
+                        <div class="author-info-name">Team AVIVX</div>
+                        <div class="author-info-role">Blog AVIVX</div>
+                    </div>
+                </div>
+                <span>📅 18 Maggio 2026</span>
+                <span>⏱ 5 min di lettura</span>
+            </div>
+            <img class="article-cover" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80" alt="Appuntamenti in un salone di bellezza" />
+        </div>
+    </section>
+
+    <div class="container article-layout">
+        <article class="article-body">
+            <div class="article-content">
+                <p>Ogni no-show è una sedia vuota, tempo perso e fatturato che manca. Per un salone, ridurre le assenze è una delle leve più potenti per migliorare i risultati senza aumentare i prezzi. Vediamo come farlo con procedure chiare e strumenti digitali.</p>
+
+                <h2>L'impatto reale degli appuntamenti saltati</h2>
+                <p>Una singola assenza non è solo la perdita del servizio, ma anche il tempo di preparazione, l'energia del team e il potenziale lavoro sostitutivo. Per un salone medio, il no-show può erodere fino al 10-15% del fatturato mensile.</p>
+
+                <h3>1. Conferme automatiche e promemoria</h3>
+                <p>Il primo passo è ridurre le dimenticanze. Con un sistema che invia:</p>
+                <ul>
+                    <li>conferma immediata dell'appuntamento</li>
+                    <li>promemoria a 48 ore</li>
+                    <li>ultimo avviso qualche ora prima</li>
+                </ul>
+                <p>la probabilità che il cliente si presenti aumenta notevolmente.</p>
+
+                <h3>2. Offri alternative facili</h3>
+                <p>I clienti apprezzano la flessibilità. Un link per spostare l'appuntamento o confermare con un clic può ridurre i rinunci e lascia il salone più tranquillo.</p>
+
+                <h2>Il processo ideale per ridurre i no-show</h2>
+                <ol>
+                    <li>Prenotazione rapida e chiara.</li>
+                    <li>Conferma automatica via SMS o email.</li>
+                    <li>Promemoria programmati con dettagli del servizio.</li>
+                    <li>Facile processo di riprenotazione.</li>
+                </ol>
+
+                <div class="info-box">
+                    <div class="info-box-title">Dato interessante</div>
+                    <p>I saloni che inviano almeno due promemoria riducono i no-show fino al 40% rispetto a chi non lo fa.</p>
+                </div>
+
+                <h2>Perché AVIVX rende tutto più semplice</h2>
+                <p>In AVIVX hai il controllo di tutti gli appuntamenti in un unico posto. Puoi impostare promemoria automatici, inviare messaggi personalizzati e vedere chi non ha ancora confermato. L'obiettivo è togliere lavoro al personale e far lavorare meglio il salone.</p>
+
+                <h2>3 azioni rapide da fare oggi</h2>
+                <ul>
+                    <li>Verifica che il gestionale invii promemoria automatically.</li>
+                    <li>Attiva la conferma con un semplice link per il cliente.</li>
+                    <li>Analizza gli orari con più assenze e proponi spostamenti intelligenti.</li>
+                </ul>
+
+                <p>Con una procedura ben impostata, gli appuntamenti diventano più affidabili e il tuo team può concentrarsi sul servizio, non sulle cancellazioni dell'ultimo minuto.</p>
+            </div>
+        </article>
+
+        <aside class="article-sidebar">
+            <div class="sidebar-card">
+                <h4>Contenuti dell'articolo</h4>
+                <ul class="toc-list">
+                    <li><a href="#"><span class="toc-num">1</span> Impegno iniziale</a></li>
+                    <li><a href="#"><span class="toc-num">2</span> Processo ideale</a></li>
+                    <li><a href="#"><span class="toc-num">3</span> Azioni rapide</a></li>
+                </ul>
+            </div>
+            <div class="sidebar-cta">
+                <h4>Vuoi meno no-show?</h4>
+                <p>Mostriamo come impostare un processo automatico che riduce le assenze del tuo salone.</p>
+                <a href="../index.html#contatto">Richiedi una demo</a>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="footer-logo">
+                        <span class="logo-mark">✦</span>
+                        <span class="logo-name">AVIVX</span>
+                    </a>
+                    <p class="footer-tagline">Il gestionale professionale per saloni di parrucchieri, centri estetici e saloni di bellezza. Made with ❤️ in Italy.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Prodotto</h4>
+                    <ul>
+                        <li><a href="../index.html#funzionalita">Funzionalità</a></li>
+                        <li><a href="../index.html#prezzi">Prezzi</a></li>
+                        <li><a href="../index.html#contatto">Demo gratuita</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Risorse</h4>
+                    <ul>
+                        <li><a href="../blog.html">Blog</a></li>
+                        <li><a href="../index.html#faq">FAQ</a></li>
+                        <li><a href="../index.html#contatto">Contattaci</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legale</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Termini di servizio</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 AVIVX. Tutti i diritti riservati.</span>
+                <span>Made in Italy</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="../script.js"></script>
+    <script>AOS.init({ duration: 600, easing: 'ease-out-quart', once: true, offset: 60 });</script>
+</body>
+</html>
