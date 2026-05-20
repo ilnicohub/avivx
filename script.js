@@ -141,19 +141,39 @@
                 return;
             }
 
-            // Simulate submission
+            // Send form via Formspree
             submitBtn.disabled = true;
             submitBtn.textContent = 'Invio in corso...';
 
-            setTimeout(function () {
-                form.querySelectorAll('input, select, textarea').forEach(function (f) {
-                    f.value = '';
-                    f.checked = false;
-                });
-                submitBtn.style.display = 'none';
-                formSuccess.style.display = 'flex';
-                formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-            }, 1200);
+            const formData = new FormData(form);
+
+            fetch(form.action, {
+                method: 'POST',
+                body: formData,
+                headers: {
+                    'Accept': 'application/json'
+                }
+            })
+            .then(response => {
+                if (response.ok) {
+                    // Success
+                    form.querySelectorAll('input, select, textarea').forEach(function (f) {
+                        f.value = '';
+                        f.checked = false;
+                    });
+                    submitBtn.style.display = 'none';
+                    formSuccess.style.display = 'flex';
+                    formSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                } else {
+                    throw new Error('Errore nell\'invio del form');
+                }
+            })
+            .catch(error => {
+                console.error('Errore:', error);
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Richiedi la demo gratuita';
+                alert('Si è verificato un errore nell\'invio del form. Riprova più tardi.');
+            });
         });
 
         // Remove error class on input
